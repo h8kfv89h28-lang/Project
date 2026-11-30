@@ -122,7 +122,7 @@
         "stato": "ok",
         "promo": false,
         "nome_sito": "METRO PROFESSIONAL forno a vapore combinato GCS1007M, manuale",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "3bf9844d-062d-41c9-96f8-73f4152836f6",
@@ -265,7 +265,9 @@
         "disponibilita_limitata": false,
         "tipo": "forno pizza",
         "stato": "ok",
-        "verificato": "2026-11-09"
+        "verificato": "2026-11-30",
+        "promo": false,
+        "nome_sito": "METRO PROFESSIONAL forno per pizza GPO1434-1C, acciaio, 97 x 89 x 43,5 cm, 1 strato, 4x 34 cm, argento/nero"
       },
       {
         "id": "1019c039-7b31-4e2c-9b90-dafd70f83c24",
@@ -284,7 +286,7 @@
         },
         "disponibilita_limitata": true,
         "immagine": "https://images.metro-marketplace.eu/item_image/1102ef71-481d-47e7-bd18-82fc65b7db6c?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "punti": [
           "8 pizze da 34 cm su 2 livelli",
           "Da 85 a 455 °C, 10 kW, 400 V",
@@ -333,12 +335,15 @@
           "giorni": "2-4"
         },
         "valutazione": {
-          "media": 4.2,
-          "recensioni": 24
+          "media": 4.3,
+          "recensioni": 27
         },
         "disponibilita_limitata": false,
         "tipo": "friggitrice",
-        "stato": "da verificare"
+        "stato": "ok",
+        "promo": false,
+        "nome_sito": "METRO PROFESSIONAL Friggitrice doppia GDF3028, acciaio inox, 55 x 61.5 x 39 cm, 2 x 8 L, 6500 W, argento",
+        "verificato": "2026-11-30"
       },
       {
         "id": "117d3075-7370-4696-bc54-22ac6d016b6c",
@@ -449,10 +454,12 @@
           "costo": "29,00 €",
           "giorni": "3-7"
         },
-        "disponibilita_limitata": false,
+        "disponibilita_limitata": true,
         "tipo": "scaldavivande",
         "stato": "ok",
-        "verificato": "2026-11-09"
+        "verificato": "2026-11-30",
+        "promo": true,
+        "nome_sito": "METRO PROFESSIONAL Vetrina scaldavivande GHV1130, 85.6 cm, 1500 W, 158 L, 3 ripiani, argento"
       },
       {
         "id": "99c819a8-b6c9-4f2b-8769-81198ad1c6ac",
@@ -486,7 +493,7 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/0c304000-b118-4b2c-b784-b88093c25f93?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO PROFESSIONAL Griglia elettrica GEG2001, acciaio inox, 62x45x19 cm, 3500 W, 2 zone di riscaldamento, vaschetta di raccolta rimovibile, argento",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "bd7df5af-b63f-49f8-8173-b370bdee4b99",
@@ -511,7 +518,7 @@
         "disponibilita_limitata": true,
         "immagine": "https://images.metro-marketplace.eu/item_image/5c92c559-07bc-4a16-b885-f4b46aec4691?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO PROFESSIONAL Griglia elettrica GEGS3001, acciaio inox, 60 x 44 cm, 3500 W, liscia",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "f1c5921b-d210-4cb7-887a-7edcc45abea2",
@@ -630,7 +637,7 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/b85f2244-c7aa-4391-85bb-53cbe78c50c9?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "CookRite By Atosa, Grill a pietralavica da terra, acciaio inox, 400x700x1085, grigio",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "9fe56623-8548-42ca-8a12-d1e10c77fcd7",
@@ -683,7 +690,7 @@
         "disponibilita_limitata": true,
         "immagine": "https://images.metro-marketplace.eu/item_image/aa0bf1a1-f733-4e9d-aff6-0058e0933b86?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "Atosa, vetrina calda showcase da banco classic WHY125L,ante in vetro temperato scorrevoli (lato operatore), acciao inox,700 x 580 x 678 mm",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "29ccb00b-d7c4-492c-b432-47aa4aebade1",
@@ -708,7 +715,40 @@
         "disponibilita_limitata": true,
         "immagine": "https://images.metro-marketplace.eu/item_image/72cd87d7-8937-48a2-a3d5-caf25a004a08?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "Piastre elettriche Top 4 fuochi T 66-Linea 600 C6FOE4FT66 Casselin",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
+      },
+      {
+        "id": "3aca6abd-9263-4aa4-aadb-fc5b7ea69194",
+        "marca": "CASSELIN",
+        "nome": "Fry top Premium liscio CPASGMLLP",
+        "url": "https://www.metro.it/marketplace/product/3aca6abd-9263-4aa4-aadb-fc5b7ea69194",
+        "punti": [
+          "Piastra in acciaio massiccio",
+          "Termostato da 140 °C a 300 °C",
+          "2 vaschette per il grasso"
+        ],
+        "tipo": "fry top",
+        "stato": "ok",
+        "aggiunto": "2026-11-30",
+        "prezzo": 541.0,
+        "promo": true,
+        "prezzo_rif": 579.0,
+        "etichetta_rif": "Prezzo abituale",
+        "sconto_sito": "-6%",
+        "venditore": "METRO",
+        "consegna": {
+          "costo": "29,00 €",
+          "giorni": "2-6"
+        },
+        "sconto_quantita": {
+          "da": 6,
+          "prezzo": 519.0,
+          "risparmio": "-4%"
+        },
+        "disponibilita_limitata": false,
+        "immagine": "https://images.metro-marketplace.eu/item_image/78b12e04-f64b-4105-8410-0f9175e9a622?impolicy=pdp_mobile_main_preview&imwidth=768",
+        "nome_sito": "Fry top Premium liscio CPASGMLLP Casselin",
+        "verificato": "2026-11-30"
       }
     ],
     "Refrigerazione": [
@@ -826,12 +866,12 @@
         },
         "sconto_quantita": {
           "da": 6,
-          "prezzo": 2204.23,
+          "prezzo": 2204.65,
           "risparmio": "-3%"
         },
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/d059270c-d178-4817-bc40-61e11d31e323?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "punti": [
           "50 kg abbattuti in 98 minuti",
           "10 teglie 600 x 400 mm",
@@ -855,7 +895,7 @@
         },
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/1132f233-1c0f-48e7-a058-24b82cafa73d?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "punti": [
           "Congela 9,9 kg in 98 minuti",
           "3 teglie 600 x 400 mm",
@@ -1086,7 +1126,7 @@
         "nome_sito": "METRO PROFESSIONAL Banco refrigerato GCC31004D, 179.5 x 70 x 85 cm, 415 L, 4 cassetti, 1 porta, argento",
         "tipo": "banco refrigerato",
         "stato": "ok",
-        "promo": false,
+        "promo": true,
         "consegna": {
           "costo": "29,00 €",
           "giorni": "3-7"
@@ -1098,12 +1138,15 @@
         "classe_energetica": "B",
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/ad0ecdc3-53d0-4f1d-9f66-471b54bf46a4?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "punti": [
           "Da -2 a +8 °C",
           "2 ripiani ampi e 4 cassetti",
           "Porta con serratura, 179,5 x 70 cm"
-        ]
+        ],
+        "prezzo_rif": 1545.23,
+        "etichetta_rif": "Prezzo più basso 30 gg",
+        "sconto_sito": "-7%"
       },
       {
         "id": "c14e64c9-845a-4808-898f-18396bf2e3ac",
@@ -1217,7 +1260,7 @@
           "Ventilato, sbrinamento automatico",
           "5 ripiani, adatto a teglie GN 1/1"
         ],
-        "venditore": "METRO",
+        "venditore": "",
         "consegna": {
           "costo": "29,00 €",
           "giorni": "3-7"
@@ -1227,10 +1270,13 @@
           "recensioni": 1
         },
         "classe_energetica": "C",
-        "disponibilita_limitata": true,
+        "disponibilita_limitata": false,
         "tipo": "congelatore",
-        "stato": "ok",
-        "verificato": "2026-11-09"
+        "stato": "escluso",
+        "verificato": "2026-11-30",
+        "promo": false,
+        "nome_sito": "METRO PROFESSIONAL Congelatore con porta in vetro GFR6600SG, 600 L, argento",
+        "motivo": "pagina non trovata o prodotto non acquistabile; non disponibile (OutOfStock); venditore '' diverso da METRO"
       },
       {
         "id": "757aed6d-1717-47e4-85f8-d7355c67939e",
@@ -1265,7 +1311,9 @@
         "disponibilita_limitata": false,
         "tipo": "congelatore",
         "stato": "ok",
-        "verificato": "2026-11-09"
+        "verificato": "2026-11-30",
+        "promo": true,
+        "nome_sito": "Iarp Congelatore Orizzontale F500 E-C, metallo, 1516x696x860 mm, statico, bianco"
       },
       {
         "id": "500befb6-824d-4076-826d-5a7a70bac872",
@@ -1359,7 +1407,9 @@
         "disponibilita_limitata": false,
         "tipo": "vetrina da banco",
         "stato": "ok",
-        "verificato": "2026-11-09"
+        "verificato": "2026-11-30",
+        "promo": true,
+        "nome_sito": "METRO PROFESSIONAL Vetrina panoramica refrigerata GGC3235B, 51.5 x 48.5 x 169 cm, 230 L, 4 ripiani regolabili, con 4 ruote, nero"
       },
       {
         "id": "c0cb84b0-329c-4edc-b22a-8e213d8d2b01",
@@ -1376,9 +1426,9 @@
         "aggiunto": "2026-11-23",
         "prezzo": 799.0,
         "promo": true,
-        "prezzo_rif": 899.0,
+        "prezzo_rif": 1042.48,
         "etichetta_rif": "Prezzo più basso 30 gg",
-        "sconto_sito": "-11%",
+        "sconto_sito": "-23%",
         "venditore": "METRO",
         "consegna": {
           "costo": "29,00 €",
@@ -1392,7 +1442,7 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/5705f27f-f90b-4c7a-946d-44874fc3f054?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO PROFESSIONAL Frigorifero GRE4600S, 78 x 74 x 192.5 cm, 600 L, argento",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "ex_fisso": "2026-11-23"
       },
       {
@@ -1428,7 +1478,7 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/f860ee34-2667-4333-8896-1e41702a82b7?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO Professional Banco refrigerato GCC2100, acciaio inox, 136 x 70 x 85 cm, 270 L, refrigerazione ventilata, 250 W, con serratura, argento",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "5fc867c2-0a00-47e0-a3cd-65ae7e632de4",
@@ -1486,7 +1536,7 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/f0748045-4144-4e29-821b-0229bfd75cb5?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "Atosa, Banco refrigerato compatto 700 TN 3 porte, piano acciaio inox 304, corpo acciao inox 201, 1365 x 700 x 943 mm (L x P x A),grigio",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "ddaffdd7-d4dc-457a-9f1b-d0f5e7bb67ef",
@@ -1512,7 +1562,40 @@
         "disponibilita_limitata": true,
         "immagine": "https://images.metro-marketplace.eu/item_image/6d82cea4-7940-4984-b537-82d373d30a5f?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "Atosa, Armadio refrigerato TN compatto TRE PORTE IN VETRO 1800mm, acciaio inox, 1800 x 730 x 1945 mm (L x P x A),grigio",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
+      },
+      {
+        "id": "16ca941d-bcca-457c-b5c6-6f851c621841",
+        "marca": "METRO PROFESSIONAL",
+        "nome": "Armadio frigo GRE6400S, 380 L",
+        "url": "https://www.metro.it/marketplace/product/16ca941d-bcca-457c-b5c6-6f851c621841",
+        "punti": [
+          "Temperatura regolabile da 0 a +8 °C",
+          "5 ripiani regolabili da 40 kg",
+          "Refrigerazione ventilata, sbrinamento auto"
+        ],
+        "tipo": "armadio frigo",
+        "stato": "ok",
+        "aggiunto": "2026-11-30",
+        "prezzo": 699.0,
+        "promo": true,
+        "prezzo_rif": 890.0,
+        "etichetta_rif": "Prezzo più basso 30 gg",
+        "sconto_sito": "-21%",
+        "venditore": "METRO",
+        "consegna": {
+          "costo": "29,00 €",
+          "giorni": "3-7"
+        },
+        "valutazione": {
+          "media": 4.3,
+          "recensioni": 3
+        },
+        "classe_energetica": "B",
+        "disponibilita_limitata": false,
+        "immagine": "https://images.metro-marketplace.eu/item_image/19f97e2b-426b-4da3-bb26-7af3c86c35ce?impolicy=pdp_mobile_main_preview&imwidth=768",
+        "nome_sito": "METRO PROFESSIONAL Frigorifero GRE6400S, 59.5 x 64 x 188.5 cm, 380 L",
+        "verificato": "2026-11-30"
       }
     ],
     "Preparazione": [
@@ -1681,9 +1764,6 @@
           "Spessore di taglio da 0 a 30 mm",
           "Affilatore integrato"
         ],
-        "prezzo_rif": 749.0,
-        "etichetta_rif": "Prezzo abituale",
-        "sconto_sito": "-2%",
         "venditore": "METRO",
         "consegna": {
           "costo": "29,00 €",
@@ -1692,7 +1772,9 @@
         "disponibilita_limitata": false,
         "tipo": "affettatrice",
         "stato": "ok",
-        "verificato": "2026-11-09"
+        "verificato": "2026-11-30",
+        "promo": false,
+        "nome_sito": "METRO PROFESSIONAL Affettatrice GFS4035, alluminio anodizzato, 62.9 x 76.3 x 54.6 cm, 400 W, Ø lama: 35 cm, spessore taglio: 0-30mm, argento"
       },
       {
         "id": "1b4f66f4-2a0f-4382-9ab5-a32a8591692e",
@@ -1711,7 +1793,7 @@
         },
         "disponibilita_limitata": true,
         "immagine": "https://images.metro-marketplace.eu/item_image/9613e227-7076-4da2-ba09-4f94d9e02d2e?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "punti": [
           "Made in Italy, motore ventilato",
           "Lama temprata con cromo duro",
@@ -1771,7 +1853,7 @@
         "stato": "ok",
         "promo": false,
         "nome_sito": "H.Koenig Affettatrice elettrica MSX250, professionale, spessore di taglio 0-12 mm, lama made in Italy da 25 cm, affilatoio integrato, 282 giri/min.",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "6a2495a8-e539-47be-9333-ec8a1093cb4e",
@@ -1779,7 +1861,7 @@
         "nome": "Affettatrice professionale MSX300, lama 30 cm",
         "url": "https://www.metro.it/marketplace/product/6a2495a8-e539-47be-9333-ec8a1093cb4e",
         "immagine": "https://images.metro-marketplace.eu/item_image/99763391-47d3-4840-8124-5048b3abfac3?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "prezzo": 448.76,
+        "prezzo": 389.9,
         "punti": [
           "Lama italiana Ø 30 cm",
           "Spessore di taglio da 0 a 15 mm",
@@ -1793,7 +1875,12 @@
         "disponibilita_limitata": false,
         "tipo": "affettatrice",
         "stato": "ok",
-        "verificato": "2026-11-09"
+        "verificato": "2026-11-30",
+        "promo": true,
+        "prezzo_rif": 448.76,
+        "etichetta_rif": "Prezzo più basso 30 gg",
+        "sconto_sito": "-13%",
+        "nome_sito": "H.Koenig Affettatrice elettrica professionale MSX300, Lama made in Italy 30cm , Affettatura precisa, Spessore di taglio 0-15 mm, 282 giri/minuti"
       },
       {
         "id": "3315f4a6-7ad0-424c-a3de-243ab5b1249b",
@@ -1855,7 +1942,7 @@
         "nome": "Robot Titanium Chef Patissier XL, 1400 W",
         "url": "https://www.metro.it/marketplace/product/0baf0c1a-a7cf-4d4e-945a-bc1756c268a1",
         "immagine": "https://images.metro-marketplace.eu/item_image/67017354-13e5-4bb4-8f6d-8b92e4564a7b?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "prezzo": 713.1,
+        "prezzo": 729.5,
         "punti": [
           "Pesa e riscalda direttamente in ciotola",
           "Ciotola in acciaio inox illuminata",
@@ -1864,7 +1951,7 @@
         "venditore": "ASD Pro",
         "consegna": {
           "costo": "Spedizione gratuita",
-          "giorni": "7-9"
+          "giorni": "6-8"
         },
         "valutazione": {
           "media": 4.8,
@@ -1875,7 +1962,7 @@
         "stato": "escluso",
         "promo": false,
         "nome_sito": "Kenwood Robot da cucina Titanium Chef Patissier XL, KWL 90.004.SI, metallo, 20 x 39,5 x 38,5 cm (La x Pr x Al), argento, 1400 W",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "motivo": "venditore 'ASD Pro' diverso da METRO"
       },
       {
@@ -1895,7 +1982,7 @@
         },
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/fd48840a-0102-454e-b457-82e55888ceac?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "punti": [
           "Fino a 8 kg di impasto",
           "3 velocità, 1100 W, a ingranaggi",
@@ -1964,7 +2051,9 @@
         "disponibilita_limitata": false,
         "tipo": "tritatutto",
         "stato": "ok",
-        "verificato": "2026-11-09"
+        "verificato": "2026-11-30",
+        "promo": true,
+        "nome_sito": "METRO PROFESSIONAL Tritatutto elettrico per verdure / hummus GFC1005, acciaio inox, 33,8 x 37,2 x 55 cm, 5 l, 800 W, argento"
       },
       {
         "id": "bec3e8ff-6aa8-4b41-bb8b-09c240c7d666",
@@ -1978,21 +2067,18 @@
           "Motore raffreddato ad aria, 1500 giri/min",
           "Coperchio con apertura di riempimento"
         ],
-        "prezzo_rif": 349.3,
-        "etichetta_rif": "Prezzo più basso 30 gg",
-        "sconto_sito": "-28%",
-        "venditore": "METRO",
+        "venditore": "",
         "consegna": {
           "costo": "7,00 €",
           "giorni": "2-4"
         },
-        "disponibilita_limitata": true,
+        "disponibilita_limitata": false,
         "tipo": "tritatutto",
         "stato": "escluso",
-        "promo": true,
+        "promo": false,
         "nome_sito": "METRO PROFESSIONAL Tritatutto elettrico per verdure GFC1008, acciaio inox, 33.8 x 37.2 x 61.8 cm, 8 L, 800 W, funzione a impulsi, apertura di ricarica",
-        "verificato": "2026-11-23",
-        "motivo": "prezzo 249.50 € sotto 290 €"
+        "verificato": "2026-11-30",
+        "motivo": "pagina non trovata o prodotto non acquistabile; non disponibile (OutOfStock); venditore '' diverso da METRO"
       },
       {
         "id": "037d8701-126f-4ff1-b65e-98155aa9c94b",
@@ -2055,7 +2141,7 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/360e09b9-a1b3-4d53-8d8b-bd71c93612a3?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO PROFESSIONAL Macchina per sottovuoto GVS1001, acciaio inox, 35.9 x 42.5 x 36.6 cm, con pompa, argento/nero",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "e2c87f89-200a-4135-9ca9-4e683120e253",
@@ -2125,6 +2211,59 @@
         "immagine": "https://images.metro-marketplace.eu/item_image/3f549988-4670-4473-899a-5b0a5d0902fe?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO PROFESSIONAL Frullatore a immersione GSM1060, 350 W/230 V, asta di miscelazione rimovibile da 42 cm, 60 L, rosso",
         "verificato": "2026-11-23"
+      },
+      {
+        "id": "dd2aaf06-77c8-4fc2-828b-2b5922af2dbd",
+        "marca": "METRO PROFESSIONAL",
+        "nome": "Tritacarne GMG1200, 200 kg/h",
+        "url": "https://www.metro.it/marketplace/product/dd2aaf06-77c8-4fc2-828b-2b5922af2dbd",
+        "punti": [
+          "Capacità 200 kg/h, motore 735 W",
+          "Rotazione oraria e antioraria",
+          "3 piastre Ø 82 mm incluse"
+        ],
+        "tipo": "tritacarne",
+        "stato": "ok",
+        "aggiunto": "2026-11-30",
+        "prezzo": 369.0,
+        "promo": false,
+        "venditore": "METRO",
+        "consegna": {
+          "costo": "7,00 €",
+          "giorni": "2-4"
+        },
+        "disponibilita_limitata": false,
+        "immagine": "https://images.metro-marketplace.eu/item_image/bf9a7971-d805-4ca2-88d3-83f6cb80a1f9?impolicy=pdp_mobile_main_preview&imwidth=768",
+        "nome_sito": "METRO Professional Tritacarne GMG1200, acciaio inox / alluminio, 23 x 43 x 52 cm, 200 kg/h, 735 W, argento",
+        "verificato": "2026-11-30"
+      },
+      {
+        "id": "b4d9b7e7-c82e-4de2-bd13-354a96ef35f6",
+        "marca": "REBER",
+        "nome": "Tritacarne professionale n.22, 600 W",
+        "url": "https://www.metro.it/marketplace/product/b4d9b7e7-c82e-4de2-bd13-354a96ef35f6",
+        "punti": [
+          "Acciaio inox AISI 304",
+          "Motore a induzione 600 W",
+          "Prodotto in Italia"
+        ],
+        "tipo": "tritacarne",
+        "stato": "ok",
+        "aggiunto": "2026-11-30",
+        "prezzo": 464.31,
+        "promo": true,
+        "prezzo_rif": 593.13,
+        "etichetta_rif": "Prezzo abituale",
+        "sconto_sito": "-21%",
+        "venditore": "METRO",
+        "consegna": {
+          "costo": "29,00 €",
+          "giorni": "4-7"
+        },
+        "disponibilita_limitata": false,
+        "immagine": "https://images.metro-marketplace.eu/item_image/c52b32c3-50ff-48dc-afef-4135cd4823ba?impolicy=pdp_mobile_main_preview&imwidth=768",
+        "nome_sito": "Reber Tritacarne Professionale n.22 600W in acciaio Inox, cm. 55x24x38",
+        "verificato": "2026-11-30"
       }
     ],
     "Bar e Caffetteria": [
@@ -2280,7 +2419,7 @@
         },
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/8b205410-fec5-4ff2-9058-d401690f9d8c?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "punti": [
           "Cubetti gourmet",
           "Contenitore da 6 kg",
@@ -2349,13 +2488,15 @@
           "risparmio": "-4%"
         },
         "valutazione": {
-          "media": 4.3,
-          "recensioni": 6
+          "media": 4.4,
+          "recensioni": 7
         },
         "disponibilita_limitata": false,
         "tipo": "frigo bevande",
         "stato": "ok",
-        "verificato": "2026-11-09"
+        "verificato": "2026-11-30",
+        "promo": true,
+        "nome_sito": "METRO Professional Frigo vetrina per bevande GBC3002, acciaio/alluminio/vetro, 90x53x86.5 cm, 198 L, refrig. ad aria, 160 W, con serratura, nero"
       },
       {
         "id": "0e22ef7a-4542-4b4b-ba31-e6bd899f2346",
@@ -2395,7 +2536,7 @@
         "nome": "Frigorifero per bevande GSC2350B, 324 L",
         "url": "https://www.metro.it/marketplace/product/28cc9533-ea5f-4c75-a830-8ceb71e37a83",
         "immagine": "https://images.metro-marketplace.eu/item_image/684010c2-6dd7-4667-83fc-2276f88a17fc?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "prezzo": 425.45,
+        "prezzo": 437.2,
         "punti": [
           "324 litri, da +2 a +8 °C",
           "4 ripiani regolabili, LED interno",
@@ -2408,7 +2549,7 @@
         },
         "sconto_quantita": {
           "da": 6,
-          "prezzo": 408.19,
+          "prezzo": 419.43,
           "risparmio": "-4%"
         },
         "valutazione": {
@@ -2419,7 +2560,9 @@
         "disponibilita_limitata": false,
         "tipo": "frigo bevande",
         "stato": "ok",
-        "verificato": "2026-11-09"
+        "verificato": "2026-11-30",
+        "promo": false,
+        "nome_sito": "METRO PROFESSIONAL Frigorifero per bevande GSC2350B, 62 x 63.6 x 201.1 cm, 324 L, nero"
       },
       {
         "id": "0558b8d6-b00f-42ad-8477-bc5cadcfd3c3",
@@ -2475,7 +2618,7 @@
         "stato": "escluso",
         "promo": false,
         "nome_sito": "Macchine da caffè automatiche",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "motivo": "pagina non trovata o prodotto non acquistabile; venditore '' diverso da METRO"
       },
       {
@@ -2503,7 +2646,9 @@
         "disponibilita_limitata": false,
         "tipo": "tritaghiaccio",
         "stato": "ok",
-        "verificato": "2026-11-09"
+        "verificato": "2026-11-30",
+        "promo": false,
+        "nome_sito": "METRO PROFESSIONAL Tritaghiaccio elettrico GEIC1000, acciaio inox, 32.9 x 19.7 x 53.3 cm, 3 L, 200 W, 160 kg/h, argento/nero"
       },
       {
         "id": "429728d2-5e5e-4b31-b3ac-9a85e239a9ea",
@@ -2521,12 +2666,12 @@
           "giorni": "3-7"
         },
         "valutazione": {
-          "media": 4.3,
-          "recensioni": 13
+          "media": 4.4,
+          "recensioni": 14
         },
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/65361676-f5db-41f0-ae2a-226ae95f752a?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "punti": [
           "Da +2 a +8 °C, per torte e pasticcini",
           "Vetro di sicurezza sui 4 lati",
@@ -2622,7 +2767,7 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/7e863290-9cca-4ccc-864e-543978b0bfc0?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO PROFESSIONAL Cantinetta frigo per vino GWC3040, 54 x 54 x 83 cm, 128 L, 48 bottiglie, nero / argento",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "8a6d11d8-a669-42a8-9ed1-d992bc5a37d0",
@@ -2724,7 +2869,7 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/7eca7a35-ba04-4bcf-890c-8432f701c370?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO Professional Cantinetta vino refrigerata GWC1171D, acciaio inox/ vetro, 59.5 x 69 x 173.7 cm, 418 L, 171 bottiglie, con serratura, nero/argento",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "cd496e54-3ca1-4ccc-99d8-65eadbea09f4",
@@ -2741,9 +2886,9 @@
         "aggiunto": "2026-11-23",
         "prezzo": 299.0,
         "promo": true,
-        "prezzo_rif": 315.76,
-        "etichetta_rif": "Prezzo abituale",
-        "sconto_sito": "-5%",
+        "prezzo_rif": 362.98,
+        "etichetta_rif": "Prezzo più basso 30 gg",
+        "sconto_sito": "-17%",
         "venditore": "METRO",
         "consegna": {
           "costo": "29,00 €",
@@ -2757,7 +2902,7 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/da4bbc16-a2a3-48ac-b95d-c282c7608346?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO PROFESSIONAL Frigorifero per bevande GSC2133B-NC, 39 x 47.5 x 188 cm, 164 L, nero",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "93f195c4-9943-4412-b05e-e6c874e6a749",
@@ -2788,7 +2933,7 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/89740682-8ffd-48ea-a4e5-e4b3a634ec7e?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "Mizumo spremiagrumi professionali per succo d'arancia naturale EASY-PRO Z, prestazioni: 22 frutta al minuto, codice 432",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "b2be4b4e-8093-4b26-b06d-3eb661087933",
@@ -2826,6 +2971,44 @@
         "immagine": "https://images.metro-marketplace.eu/item_image/5a1799db-018d-4822-8964-9e89cf3607d4?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO Professional Vetrina refrigerata da tavolo GCV1160R, 88 x 56.8 x 68.6 cm, 169 L, argento / nero",
         "verificato": "2026-11-23"
+      },
+      {
+        "id": "5324605e-000e-4c57-a23f-2f4d58626ff4",
+        "marca": "METRO PROFESSIONAL",
+        "nome": "Frigo da bar GBC3103, 308 L",
+        "url": "https://www.metro.it/marketplace/product/5324605e-000e-4c57-a23f-2f4d58626ff4",
+        "punti": [
+          "Temperatura da 0 a +10 °C",
+          "9 ripiani regolabili, LED interno",
+          "Porte scorrevoli in vetro con serratura"
+        ],
+        "tipo": "frigo bevande",
+        "stato": "ok",
+        "aggiunto": "2026-11-30",
+        "prezzo": 649.0,
+        "promo": true,
+        "prezzo_rif": 669.99,
+        "etichetta_rif": "Prezzo consigliato",
+        "sconto_sito": "-3%",
+        "venditore": "METRO",
+        "consegna": {
+          "costo": "29,00 €",
+          "giorni": "3-7"
+        },
+        "sconto_quantita": {
+          "da": 6,
+          "prezzo": 628.47,
+          "risparmio": "-3%"
+        },
+        "valutazione": {
+          "media": 4.0,
+          "recensioni": 9
+        },
+        "classe_energetica": "D",
+        "disponibilita_limitata": false,
+        "immagine": "https://images.metro-marketplace.eu/item_image/01e9c0b9-e045-440c-95e9-3bfea603f38d?impolicy=pdp_mobile_main_preview&imwidth=768",
+        "nome_sito": "METRO PROFESSIONAL Frigorifero da bar GBC3103, 135 x 52 x 86.5 cm, 308 L, nero",
+        "verificato": "2026-11-30"
       }
     ],
     "Lavaggio": [
@@ -2978,7 +3161,7 @@
         "sconto_sito": "-10%",
         "tipo": "lavabicchieri",
         "stato": "ok",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "promo": true,
         "nome_sito": "METRO Professional Lavabicchieri GGW1001, acciaio inox, 42 x 47 x 63,5 cm, 230 V, 30 cicli di lavaggio/h, cesto 35 x 35 cm, con pompa di scarico"
       },
@@ -3008,7 +3191,7 @@
         },
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/569bf922-4344-436e-8ca7-fd74a00c9c4d?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "punti": [
           "30 lavaggi/ora, ciclo 120 secondi",
           "Bicchieri fino a 20,5 cm",
@@ -3032,7 +3215,7 @@
         },
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/4ee0994b-b7b9-4a38-98d9-36e07d7c883e?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "punti": [
           "30 lavaggi/ora, ciclo 120 secondi",
           "Bicchieri fino a 23,5 cm",
@@ -3045,7 +3228,7 @@
         "nome": "Lavapentole professionale GHP1300SW, 400 V",
         "url": "https://www.metro.it/marketplace/product/905f240a-3b81-4dc7-9bf5-fe1085573c96",
         "immagine": "https://images.metro-marketplace.eu/item_image/6db6b4e6-a94b-48c0-a6b6-d8d18696133d?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "prezzo": 3892.39,
+        "prezzo": 3299.0,
         "punti": [
           "Fino a 48 cestelli/ora (ciclo 75 s)",
           "Dosatori brillantante e detergente",
@@ -3059,7 +3242,12 @@
         "disponibilita_limitata": true,
         "tipo": "lavapentole",
         "stato": "ok",
-        "verificato": "2026-11-09"
+        "verificato": "2026-11-30",
+        "promo": true,
+        "prezzo_rif": 3563.99,
+        "etichetta_rif": "Prezzo consigliato",
+        "sconto_sito": "-7%",
+        "nome_sito": "METRO PROFESSIONAL Lavapentole professionale GHP1300SW, 68.5 x 72 x 169 cm 400 V, 1.3 L/ciclo, senza pompa di scarico"
       },
       {
         "id": "d915ad6a-fa40-4b3b-885b-409e6a9298a0",
@@ -3100,9 +3288,9 @@
         "nome": "Lavastoviglie GDW1045SW con pompa di scarico",
         "url": "https://www.metro.it/marketplace/product/dd878443-9015-4b9a-928e-5f247dd68f51",
         "immagine": "https://images.metro-marketplace.eu/item_image/3b86c645-3640-4a84-8633-1343864e2ec3?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "prezzo": 1390.0,
+        "prezzo": 1299.0,
         "punti": [
-          "Dosatori detersivo e brillantante integrati",
+          "Dosatori detersivo e brillantante inclusi",
           "Pompa di scarico, solo 1,3 L per ciclo",
           "Cesto 45 x 45 cm, 30 lavaggi/ora"
         ],
@@ -3114,7 +3302,12 @@
         "disponibilita_limitata": false,
         "tipo": "lavastoviglie",
         "stato": "ok",
-        "verificato": "2026-11-09"
+        "verificato": "2026-11-30",
+        "promo": true,
+        "prezzo_rif": 1390.0,
+        "etichetta_rif": "Prezzo più basso 30 gg",
+        "sconto_sito": "-6%",
+        "nome_sito": "METRO PROFESSIONAL Lavastoviglie GDW1045SW, 53.2 x 55 x 80 cm, 230 V, 1.3 litri/ciclo, con pompa di scarico"
       },
       {
         "id": "7b18883e-2199-4d17-adee-36aac0ce239e",
@@ -3140,7 +3333,7 @@
         },
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/a86b0673-05a8-4356-a5e8-a42926f53219?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "verificato": "2026-11-16",
+        "verificato": "2026-11-30",
         "punti": [
           "Dosatori brillantante e detersivo",
           "Addolcitore incluso, 1,3 L/ciclo",
@@ -3215,7 +3408,7 @@
         },
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/48d9d60b-9a2f-4b0b-97c1-d56d6211356a?impolicy=pdp_mobile_main_preview&imwidth=768",
-        "verificato": "2026-11-23",
+        "verificato": "2026-11-30",
         "punti": [
           "Fino a 48 cesti/ora",
           "Dosatori brillantante e detersivo",
@@ -3280,7 +3473,7 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/3f71fbd6-2709-4c1d-b8ff-bc099e054a00?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "Lavastoviglie 500 con pompa di scarico integrato CLVA50PVB Casselin",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "f1cbdf15-7bfd-4eaf-9409-f56a8f58ac9e",
@@ -3305,7 +3498,7 @@
         "disponibilita_limitata": true,
         "immagine": "https://images.metro-marketplace.eu/item_image/c1db9a6c-be5f-4a37-b733-65a0ce9f6698?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "Lavastoviglie 500 con pompa di scarico e addolcitore integrato CLVA50PVADB Casselin",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "ff4589e1-a624-4c82-9d01-f72872e4799c",
@@ -3363,7 +3556,7 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/ee1867fd-b629-4406-b9a9-624c6b03ac9b?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "Lavabicchieri 400 con pompa di scarico integrato CLV40PVB Casselin",
-        "verificato": "2026-11-23"
+        "verificato": "2026-11-30"
       },
       {
         "id": "fb1666fa-f0c8-40e5-8c92-19a85233e422",
@@ -3425,6 +3618,31 @@
         "immagine": "https://images.metro-marketplace.eu/item_image/094f0e19-5c59-44e4-ad88-9980bc9802bb?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "Lavastoviglie a cappottina CLVACB Casselin",
         "verificato": "2026-11-23"
+      },
+      {
+        "id": "50d65159-5ff1-4344-a483-01e70807affd",
+        "marca": "METRO PROFESSIONAL",
+        "nome": "Lucidatrice per bicchieri GGP1000",
+        "url": "https://www.metro.it/marketplace/product/50d65159-5ff1-4344-a483-01e70807affd",
+        "punti": [
+          "Aria calda 50-60 °C per asciugare",
+          "5 spazzole in fibra rimovibili",
+          "Per bicchieri e tazze di ogni misura"
+        ],
+        "tipo": "lucidabicchieri",
+        "stato": "ok",
+        "aggiunto": "2026-11-30",
+        "prezzo": 499.0,
+        "promo": false,
+        "venditore": "METRO",
+        "consegna": {
+          "costo": "7,00 €",
+          "giorni": "2-4"
+        },
+        "disponibilita_limitata": false,
+        "immagine": "https://images.metro-marketplace.eu/item_image/5f0c1e5a-19f4-48fd-ba44-ad134a2ebd3c?impolicy=pdp_mobile_main_preview&imwidth=768",
+        "nome_sito": "METRO Professional Lucidatrice per bicchieri GGP1000, acciaio inox / alluminio, 31x31x50 cm, con erogatore di aria calda a 50-60 °C, 1150 W, argento",
+        "verificato": "2026-11-30"
       }
     ]
   }
