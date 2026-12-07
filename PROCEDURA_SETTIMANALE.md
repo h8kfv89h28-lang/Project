@@ -120,7 +120,15 @@ python src/genera_volantini.py
 Lo script si ferma con `ERRORE:` se un dato obbligatorio manca o il venditore non è METRO (correggere e rilanciare)
 e stampa `AVVISO:` per prezzi sotto 290 €, punti oltre 42 caratteri o schede con contenuto tagliato
 (da correggere accorciando nome o punti). Crea anche `output/MarketPlace_A4.pdf` e
-`output/MarketPlace_WA.pdf`. Controllare l'anteprima dei PDF, fare commit e push
+`output/MarketPlace_WA.pdf`. Prima della generazione `python -m unittest discover tests` deve passare.
+
+Grafica approvata da Michael il 07/12/2026 (non cambiarla a mano): nome "MarketPlace" (mai "Mercato Online"),
+prodotti ordinati per sconto, "Risparmi X €" solo con riferimento "Prezzo più basso 30 gg", colore e icona per
+categoria (`STILE_CATEGORIA` in `genera_volantini.py`: una categoria nuova va aggiunta lì), Ref e misure L × P × A
+dal catalogo. Link attesi: 13 per volantino A4 (2 per prodotto + "Vedi tutta la categoria"), 12 per volantino
+WhatsApp; quindi 65 in MarketPlace_A4.pdf e 60 in MarketPlace_WA.pdf.
+
+Controllare l'anteprima dei PDF, fare commit e push
 su main, inviare `output/MarketPlace_A4.pdf` e `output/MarketPlace_WA.pdf` (lo zip non si crea più: richiesta di
 Michael del 23/11/2026) con un riepilogo delle modifiche (prezzi cambiati,
 promo nuove/terminate, venditori cambiati, articoli nuovi e ritornati per categoria, articoli esclusi e motivo,
