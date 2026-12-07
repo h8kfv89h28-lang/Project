@@ -1,4 +1,4 @@
-"""Test della scelta settimanale (3 fissi + 3 a rotazione) su un catalogo finto."""
+"""Test della scelta settimanale (6 articoli a rotazione, promo prima) su un catalogo finto."""
 import os
 import sys
 import unittest
@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 import rotazione as r  # noqa: E402
 
 OGGI = "2026-11-16"
-REGOLE = {"fissi": 3, "rotazione": 3, "pausa_settimane": 4}
+REGOLE = {"fissi": 0, "rotazione": 6, "pausa_settimane": 3}  # come data/catalogo.json
 
 
 def art(i, tipo, fisso=False, promo=0, verificato=OGGI, stato="ok"):
@@ -21,43 +21,54 @@ def art(i, tipo, fisso=False, promo=0, verificato=OGGI, stato="ok"):
 
 
 class TestScelta(unittest.TestCase):
+    """Regole in vigore dal 23/11/2026: nessun fisso, 6 articoli a rotazione, promo prima, pausa 3 settimane."""
+
     def setUp(self):
-        self.cat = [art(1, "forno", True), art(2, "piastra", True), art(3, "friggitrice", True),
+        self.cat = [art(1, "forno"), art(2, "piastra"), art(3, "friggitrice"),
                     art(4, "forno"), art(5, "microonde", promo=10), art(6, "cuocipasta"),
                     art(7, "microonde", promo=30), art(8, "griglia"), art(9, "forno", promo=5)]
 
-    def scegli(self, storico, solo=True):
-        fissi, rot, _ = r.scegli("Cottura", self.cat, storico, REGOLE, OGGI, set(), solo)
+    def scegli(self, storico, solo=True, regole=REGOLE):
+        fissi, rot, _ = r.scegli("Cottura", self.cat, storico, regole, OGGI, set(), solo)
         return [a["id"] for a in fissi], [c["a"]["id"] for c in rot]
 
-    def test_fissi_e_promo_e_varieta(self):
+    def test_promo_prima_e_varieta(self):
         fissi, rot = self.scegli({"uscite": []})
-        self.assertEqual(fissi, ["id1", "id2", "id3"])
-        # promo più alta per prima, poi tipi non presenti (niente secondo microonde né forno)
-        self.assertEqual(rot, ["id7", "id6", "id8"])
+        self.assertEqual(fissi, [])
+        self.assertEqual(len(rot), 6)
+        # tutte le promo prima (la più alta in testa, tipi diversi prima di ripetere un tipo), poi prezzo pieno
+        self.assertEqual(rot[:3], ["id7", "id9", "id5"])
+        self.assertEqual(rot[3:], ["id2", "id3", "id6"])
 
     def test_pausa(self):
         storico = {"uscite": [{"data": "2026-11-09", "categorie": {"Cottura": ["id7", "id6"]}}]}
         _, rot = self.scegli(storico)
         self.assertNotIn("id7", rot)
         self.assertNotIn("id6", rot)
-        self.assertEqual(len(rot), 3)
+        self.assertEqual(len(rot), 6)
 
     def test_pausa_scaduta(self):
-        storico = {"uscite": [{"data": "2026-10-19", "categorie": {"Cottura": ["id7"]}}]}  # 28 giorni fa
+        storico = {"uscite": [{"data": "2026-10-26", "categorie": {"Cottura": ["id7"]}}]}  # 3 settimane fa
         _, rot = self.scegli(storico)
-        self.assertIn("id7", rot)
-
-    def test_fisso_escluso_sostituito(self):
-        self.cat[0]["stato"] = "escluso"
-        fissi, rot = self.scegli({"uscite": []})
-        self.assertEqual(fissi, ["id2", "id3"])
-        self.assertEqual(len(rot), 4)
+        self.assertEqual(rot[0], "id7")
 
     def test_solo_verificati_oggi(self):
         self.cat[6]["verificato"] = "2026-11-09"
         _, rot = self.scegli({"uscite": []})
         self.assertNotIn("id7", rot)
+
+    def test_fissi_se_riattivati(self):
+        """Il meccanismo dei fissi resta disponibile se si rimette "fissi" > 0 nelle regole."""
+        for a in self.cat[:3]:
+            a["fisso"] = True
+        regole = {"fissi": 3, "rotazione": 3, "pausa_settimane": 3}
+        fissi, rot = self.scegli({"uscite": []}, regole=regole)
+        self.assertEqual(fissi, ["id1", "id2", "id3"])
+        self.assertEqual(rot, ["id7", "id5", "id9"])  # solo promo
+        self.cat[0]["stato"] = "escluso"
+        fissi, rot = self.scegli({"uscite": []}, regole=regole)
+        self.assertEqual(fissi, ["id2", "id3"])
+        self.assertEqual(len(rot), 4)
 
 
 class TestAggiorna(unittest.TestCase):
