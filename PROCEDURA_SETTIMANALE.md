@@ -123,7 +123,8 @@ e stampa `AVVISO:` per prezzi sotto 290 €, punti oltre 42 caratteri o schede c
 `output/MarketPlace_WA.pdf`. Prima della generazione `python -m unittest discover tests` deve passare.
 
 Grafica approvata da Michael il 07/12/2026 (non cambiarla a mano): nome "MarketPlace" (mai "Mercato Online"),
-prodotti ordinati per sconto, "Risparmi X €" solo con riferimento "Prezzo più basso 30 gg", colore e icona per
+prodotti ordinati per sconto, "Risparmi X €" sempre sotto il prezzo di riferimento (la percentuale di sconto
+solo nel badge in alto sulla foto, scelta di Michael del 07/12/2026), colore e icona per
 categoria (`STILE_CATEGORIA` in `genera_volantini.py`: una categoria nuova va aggiunta lì), Ref e misure L × P × A
 dal catalogo. Link attesi: 13 per volantino A4 (2 per prodotto + "Vedi tutta la categoria"), 12 per volantino
 WhatsApp; quindi 65 in MarketPlace_A4.pdf e 60 in MarketPlace_WA.pdf.

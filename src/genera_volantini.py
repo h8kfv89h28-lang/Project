@@ -238,8 +238,8 @@ def blocco_prezzo(p, fs):
     if promo:
         barrato = p["etichetta_rif"].startswith("Prezzo più basso")
         rif = f'<s>{euro(p["prezzo_rif"])}</s>' if barrato else euro(p["prezzo_rif"])
-        risp = (f'<br>Risparmi {euro(p["prezzo_rif"] - p["prezzo"])}' if barrato and sconto(p) >= 10
-                else esc(p["sconto_sito"]))
+        # risparmio sempre in euro; la percentuale sta solo nel badge sulla foto (scelta di Michael del 07/12/2026)
+        risp = f'<br><span style="font-size:1.12em">Risparmi {euro(p["prezzo_rif"] - p["prezzo"])}</span>'
         out += (f'<div class="grey" style="font-size:{0.38*fs}px;margin-top:{0.12*fs}px">{esc(p["etichetta_rif"])}: '
                 f'{rif} <b class="promo">{risp}</b></div>')
     return out
