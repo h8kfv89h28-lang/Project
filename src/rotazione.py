@@ -274,6 +274,11 @@ def aggiorna_articolo(a, r, oggi):
         a["immagine"] = r["og_image"].split("?")[0] + IMG_POLICY
     if not a.get("marca") and r.get("marca_sito"):
         a["marca"] = r["marca_sito"]
+    for k in ("ref", "dimensioni"):  # codice articolo e ingombro verificato (mostrati nei volantini)
+        if r.get(k):
+            a[k] = r[k]
+        else:
+            a.pop(k, None)
     if r.get("titolo"):
         a["nome_sito"] = r["titolo"]
     a["verificato"] = oggi

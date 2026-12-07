@@ -36,7 +36,9 @@
             "recensioni": 2
           },
           "disponibilita_limitata": false,
-          "ex_fisso": "2026-11-23"
+          "ex_fisso": "2026-11-23",
+          "ref": "AAA0000704482",
+          "dimensioni": "72 × 49,8 × 24 cm"
         },
         {
           "marca": "ATOSA",
@@ -58,7 +60,8 @@
             "giorni": "3-7"
           },
           "disponibilita_limitata": false,
-          "ex_fisso": "2026-11-23"
+          "ex_fisso": "2026-11-23",
+          "ref": "AAA0046141065"
         },
         {
           "marca": "ATOSA",
@@ -77,7 +80,9 @@
             "giorni": "3-7"
           },
           "disponibilita_limitata": true,
-          "immagine": "https://images.metro-marketplace.eu/item_image/aa0bf1a1-f733-4e9d-aff6-0058e0933b86?impolicy=pdp_mobile_main_preview&imwidth=768"
+          "immagine": "https://images.metro-marketplace.eu/item_image/aa0bf1a1-f733-4e9d-aff6-0058e0933b86?impolicy=pdp_mobile_main_preview&imwidth=768",
+          "ref": "AAA0046119384",
+          "dimensioni": "58 × 70 × 67,8 cm"
         },
         {
           "marca": "CASSELIN",
@@ -96,7 +101,9 @@
             "giorni": "2-6"
           },
           "disponibilita_limitata": false,
-          "immagine": "https://images.metro-marketplace.eu/item_image/3757cdd1-a722-4bba-85bd-3ca1ad575777?impolicy=pdp_mobile_main_preview&imwidth=768"
+          "immagine": "https://images.metro-marketplace.eu/item_image/3757cdd1-a722-4bba-85bd-3ca1ad575777?impolicy=pdp_mobile_main_preview&imwidth=768",
+          "ref": "AAA0045576813",
+          "dimensioni": "90 × 58,8 × 22,7 cm"
         },
         {
           "marca": "METRO PROFESSIONAL",
@@ -114,7 +121,9 @@
             "costo": "29,00 €",
             "giorni": "3-7"
           },
-          "disponibilita_limitata": true
+          "disponibilita_limitata": true,
+          "ref": "AAA0046369163",
+          "dimensioni": "73 × 85,5 × 85 cm"
         },
         {
           "url": "https://www.metro.it/marketplace/product/3bf9844d-062d-41c9-96f8-73f4152836f6",
@@ -141,7 +150,9 @@
             "Convezione, grill e scongelamento",
             "250 °C in meno di 15 minuti",
             "2 teglie e 2 griglie incluse"
-          ]
+          ],
+          "ref": "AAA0000061972",
+          "dimensioni": "59 × 70,5 × 59 cm"
         }
       ]
     },
@@ -175,7 +186,9 @@
           },
           "classe_energetica": "D",
           "disponibilita_limitata": false,
-          "ex_fisso": "2026-11-23"
+          "ex_fisso": "2026-11-23",
+          "ref": "AAA0000913673",
+          "dimensioni": "62 × 64,6 × 193,5 cm"
         },
         {
           "url": "https://www.metro.it/marketplace/product/c14e64c9-845a-4808-898f-18396bf2e3ac",
@@ -200,7 +213,9 @@
             "Da -22 a -15 °C",
             "7 ripiani da 55 kg ciascuno",
             "Serratura e pannello digitale"
-          ]
+          ],
+          "ref": "AAA0000255170",
+          "dimensioni": "78 × 74 × 192,5 cm"
         },
         {
           "marca": "METRO PROFESSIONAL",
@@ -227,7 +242,9 @@
           },
           "classe_energetica": "B",
           "disponibilita_limitata": false,
-          "immagine": "https://images.metro-marketplace.eu/item_image/70525e15-9d80-431f-b0ff-f87386b27827?impolicy=pdp_mobile_main_preview&imwidth=768"
+          "immagine": "https://images.metro-marketplace.eu/item_image/70525e15-9d80-431f-b0ff-f87386b27827?impolicy=pdp_mobile_main_preview&imwidth=768",
+          "ref": "AAA0046577042",
+          "dimensioni": "131,4 × 80,5 × 209 cm"
         },
         {
           "url": "https://www.metro.it/marketplace/product/500befb6-824d-4076-826d-5a7a70bac872",
@@ -248,7 +265,9 @@
             "Da 0 a 8 °C per ingredienti freschi",
             "Per contenitori da GN 1/1 a GN 1/6",
             "Compatta: 90 x 70 x 88,8 cm"
-          ]
+          ],
+          "ref": "AAA0000022825",
+          "dimensioni": "90 × 70 × 88,8 cm"
         },
         {
           "marca": "METRO PROFESSIONAL",
@@ -271,7 +290,9 @@
           },
           "classe_energetica": "C",
           "disponibilita_limitata": false,
-          "immagine": "https://images.metro-marketplace.eu/item_image/12c55651-5ee4-4c9e-b2df-639cbf8b17f8?impolicy=pdp_mobile_main_preview&imwidth=768"
+          "immagine": "https://images.metro-marketplace.eu/item_image/12c55651-5ee4-4c9e-b2df-639cbf8b17f8?impolicy=pdp_mobile_main_preview&imwidth=768",
+          "ref": "AAA0046587581",
+          "dimensioni": "73 × 80,5 × 209 cm"
         },
         {
           "marca": "METRO PROFESSIONAL",
@@ -298,7 +319,9 @@
           "prezzo_rif": 899.0,
           "etichetta_rif": "Prezzo più basso 30 gg",
           "sconto_sito": "-2%",
-          "ex_fisso": "2026-11-23"
+          "ex_fisso": "2026-11-23",
+          "ref": "AAA0000704369",
+          "dimensioni": "120 × 72,5 × 206,6 cm"
         }
       ]
     },
@@ -324,7 +347,9 @@
             "giorni": "2-4"
           },
           "disponibilita_limitata": false,
-          "immagine": "https://images.metro-marketplace.eu/item_image/032c65bc-4baf-4916-a55d-2362f9f99780?impolicy=pdp_mobile_main_preview&imwidth=768"
+          "immagine": "https://images.metro-marketplace.eu/item_image/032c65bc-4baf-4916-a55d-2362f9f99780?impolicy=pdp_mobile_main_preview&imwidth=768",
+          "ref": "AAA0045953491",
+          "dimensioni": "24 × 58 × 53,5 cm"
         },
         {
           "marca": "H.KOENIG",
@@ -346,7 +371,9 @@
             "media": 4.0,
             "recensioni": 1
           },
-          "disponibilita_limitata": true
+          "disponibilita_limitata": true,
+          "ref": "AAA0000768465",
+          "dimensioni": "42 × 51 × 39 cm"
         },
         {
           "url": "https://www.metro.it/marketplace/product/3315f4a6-7ad0-424c-a3de-243ab5b1249b",
@@ -364,7 +391,9 @@
             "4 velocità in base all'impasto",
             "Vasca estraibile a sgancio rapido",
             "Uncino, spatola e frusta in inox"
-          ]
+          ],
+          "ref": "AAA0046701962",
+          "dimensioni": "47 × 54 × 81 cm"
         },
         {
           "marca": "METRO PROFESSIONAL",
@@ -391,7 +420,9 @@
             "da": 6,
             "prezzo": 385.83,
             "risparmio": "-3%"
-          }
+          },
+          "ref": "AAA0045966489",
+          "dimensioni": "37,2 × 44,3 × 24,9 cm"
         },
         {
           "url": "https://www.metro.it/marketplace/product/c6159039-c6d4-4374-b9cc-7b69ce216f18",
@@ -413,7 +444,9 @@
             "Spessore di taglio da 0 a 15 mm",
             "Affilatore integrato",
             "Corpo in lega alluminio-magnesio"
-          ]
+          ],
+          "ref": "AAA0047009774",
+          "dimensioni": "47,5 × 57,8 × 42,5 cm"
         },
         {
           "marca": "METRO PROFESSIONAL",
@@ -441,7 +474,9 @@
             "recensioni": 1
           },
           "disponibilita_limitata": false,
-          "ex_fisso": "2026-11-23"
+          "ex_fisso": "2026-11-23",
+          "ref": "AAA0000022979",
+          "dimensioni": "25,8 × 64,3 × 55,3 cm"
         }
       ]
     },
@@ -479,7 +514,9 @@
             "prezzo": 752.16,
             "risparmio": "-4%"
           },
-          "ex_fisso": "2026-11-23"
+          "ex_fisso": "2026-11-23",
+          "ref": "AAA0045485273",
+          "dimensioni": "46,5 × 51 × 69,5 cm"
         },
         {
           "marca": "METRO PROFESSIONAL",
@@ -504,7 +541,9 @@
             "media": 3.7,
             "recensioni": 17
           },
-          "disponibilita_limitata": false
+          "disponibilita_limitata": false,
+          "ref": "AAA0000969856",
+          "dimensioni": "42 × 51,4 × 65,5 cm"
         },
         {
           "url": "https://www.metro.it/marketplace/product/21dd217a-4851-40d4-a990-a54014065d2d",
@@ -525,7 +564,9 @@
             "Da +2 a +8 °C, per torte e pasticcini",
             "2 ripiani regolabili da 20 kg",
             "Display temperatura, luce LED"
-          ]
+          ],
+          "ref": "AAA0001117103",
+          "dimensioni": "81 × 59,5 × 68,5 cm"
         },
         {
           "marca": "METRO PROFESSIONAL",
@@ -552,7 +593,9 @@
           },
           "classe_energetica": "C",
           "disponibilita_limitata": false,
-          "ex_fisso": "2026-11-23"
+          "ex_fisso": "2026-11-23",
+          "ref": "AAA0046110891",
+          "dimensioni": "59,5 × 54,5 × 159 cm"
         },
         {
           "marca": "METRO PROFESSIONAL",
@@ -579,7 +622,9 @@
           },
           "classe_energetica": "D",
           "disponibilita_limitata": false,
-          "immagine": "https://images.metro-marketplace.eu/item_image/c570769b-4620-4eab-b21a-bc7f9d57f865?impolicy=pdp_mobile_main_preview&imwidth=768"
+          "immagine": "https://images.metro-marketplace.eu/item_image/c570769b-4620-4eab-b21a-bc7f9d57f865?impolicy=pdp_mobile_main_preview&imwidth=768",
+          "ref": "AAA0000695762",
+          "dimensioni": "90 × 52 × 86,5 cm"
         },
         {
           "marca": "METRO PROFESSIONAL",
@@ -606,7 +651,9 @@
           },
           "classe_energetica": "C",
           "disponibilita_limitata": false,
-          "immagine": "https://images.metro-marketplace.eu/item_image/fee3f749-685c-43ae-acf4-90611bf9c743?impolicy=pdp_mobile_main_preview&imwidth=768"
+          "immagine": "https://images.metro-marketplace.eu/item_image/fee3f749-685c-43ae-acf4-90611bf9c743?impolicy=pdp_mobile_main_preview&imwidth=768",
+          "ref": "AAA0046109842",
+          "dimensioni": "59,5 × 54,5 × 159 cm"
         }
       ]
     },
@@ -638,7 +685,9 @@
             "Dosatori brillantante e detersivo",
             "Addolcitore incluso, 1,3 L/ciclo",
             "30 lavaggi/ora"
-          ]
+          ],
+          "ref": "AAA0045544991",
+          "dimensioni": "58,2 × 61 × 82,2 cm"
         },
         {
           "marca": "METRO PROFESSIONAL",
@@ -669,7 +718,9 @@
             "recensioni": 4
           },
           "disponibilita_limitata": false,
-          "ex_fisso": "2026-11-23"
+          "ex_fisso": "2026-11-23",
+          "ref": "AAA0045594409",
+          "dimensioni": "75,5 × 74,5 × 148 cm"
         },
         {
           "marca": "CASSELIN",
@@ -691,7 +742,9 @@
           "immagine": "https://images.metro-marketplace.eu/item_image/ee1867fd-b629-4406-b9a9-624c6b03ac9b?impolicy=pdp_mobile_main_preview&imwidth=768",
           "prezzo_rif": 1841.74,
           "etichetta_rif": "Prezzo abituale",
-          "sconto_sito": "-3%"
+          "sconto_sito": "-3%",
+          "ref": "AAA0047450429",
+          "dimensioni": "46,8 × 51 × 71,4 cm"
         },
         {
           "marca": "METRO PROFESSIONAL",
@@ -717,7 +770,9 @@
             "recensioni": 3
           },
           "disponibilita_limitata": false,
-          "ex_fisso": "2026-11-23"
+          "ex_fisso": "2026-11-23",
+          "ref": "AAA0045441655",
+          "dimensioni": "56,5 × 61 × 82,5 cm"
         },
         {
           "url": "https://www.metro.it/marketplace/product/fd7b93fb-8a4f-4e23-a0c9-5e3057ecd4de",
@@ -738,7 +793,8 @@
             "Fino a 48 cesti/ora",
             "Dosatori brillantante e detersivo",
             "Vasca e capotta in inox AISI 304"
-          ]
+          ],
+          "ref": "AAA0045544983"
         },
         {
           "marca": "CASSELIN",
@@ -760,7 +816,9 @@
             "giorni": "2-6"
           },
           "disponibilita_limitata": false,
-          "immagine": "https://images.metro-marketplace.eu/item_image/6183aada-3e6f-4170-b505-d5a4dc3bc07e?impolicy=pdp_mobile_main_preview&imwidth=768"
+          "immagine": "https://images.metro-marketplace.eu/item_image/6183aada-3e6f-4170-b505-d5a4dc3bc07e?impolicy=pdp_mobile_main_preview&imwidth=768",
+          "ref": "AAA0045576561",
+          "dimensioni": "48,5 × 42 × 66 cm"
         }
       ]
     }

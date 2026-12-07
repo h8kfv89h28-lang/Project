@@ -1,6 +1,6 @@
-# Volantini Horeca – METRO Mercato Online (Trento)
+# Volantini Horeca – METRO MarketPlace (Trento)
 
-Volantini di attrezzature professionali **vendute direttamente da METRO** sul Mercato Online METRO, 5 categorie × 6 prodotti,
+Volantini di attrezzature professionali **vendute direttamente da METRO** sul MarketPlace METRO, 5 categorie × 6 prodotti,
 da inviare ai clienti dal team commerciale.
 
 ## Cosa viene generato (`output/`)

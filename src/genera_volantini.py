@@ -1,4 +1,4 @@
-"""Generatore volantini Horeca METRO Mercato Online.
+"""Generatore volantini Horeca METRO MarketPlace.
 
 Da data/prodotti.json + config.json produce, per ogni categoria (max 6 referenze):
   - output/PDF_A4/Volantino_METRO_<Categoria>_A4.pdf              A4, pulsanti cliccabili e QR code
@@ -57,7 +57,7 @@ EEC_COLORI = {"A": "#00A651", "B": "#50B848", "C": "#BFD730", "D": "#FFF200",
 # ---------------------------------------------------------------- utilità
 def euro(v):
     s = f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
-    return f"{s} €"
+    return f"{s}\u00a0€"
 
 
 def esc(t):
@@ -132,7 +132,22 @@ def foto(prod):
     return "file://" + foto_ottimizzata(path)
 
 
+def rifila(path):
+    from PIL import ImageChops
+    out = path.replace("/img/", "/img_trim/")
+    if not os.path.exists(out):
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        im = Image.open(path).convert("RGB")
+        diff = ImageChops.difference(im, Image.new("RGB", im.size, "white")).convert("L").point(lambda v: 255 if v > 18 else 0)
+        bb = diff.getbbox() or (0, 0) + im.size
+        w, h = bb[2]-bb[0], bb[3]-bb[1]; m = int(max(w, h)*0.03)
+        bb = (max(0, bb[0]-m), max(0, bb[1]-m), min(im.width, bb[2]+m), min(im.height, bb[3]+m))
+        im.crop(bb).save(out, "JPEG", quality=90)
+    return out
+
+
 def foto_ottimizzata(path, lato_max=900, qualita=82):
+    path = rifila(path)
     """Copia più leggera della foto per l'inserimento nel PDF (stessa resa a schermo e in stampa)."""
     dest_dir = os.path.join(tempfile.gettempdir(), "volantini_foto")
     os.makedirs(dest_dir, exist_ok=True)
@@ -205,6 +220,15 @@ def blocco_valutazione(p, fs):
             f'<span class="grey">{str(v["media"]).replace(".", ",")} ({v["recensioni"]} recensioni)</span></div>')
 
 
+def sconto(p):
+    m = re.search(r"(\d+)", p.get("sconto_sito") or "")
+    return int(m.group(1)) if p.get("prezzo_rif") is not None and m else 0
+
+
+def ordina(prodotti):
+    return sorted(prodotti, key=lambda p: -sconto(p))
+
+
 def blocco_prezzo(p, fs):
     """Prezzo come sul sito: rosso se in promo, blu se prezzo pieno. fs = corpo del prezzo in px."""
     promo = p.get("prezzo_rif") is not None
@@ -214,31 +238,72 @@ def blocco_prezzo(p, fs):
     if promo:
         barrato = p["etichetta_rif"].startswith("Prezzo più basso")
         rif = f'<s>{euro(p["prezzo_rif"])}</s>' if barrato else euro(p["prezzo_rif"])
+        risp = (f'<br>Risparmi {euro(p["prezzo_rif"] - p["prezzo"])}' if barrato and sconto(p) >= 10
+                else esc(p["sconto_sito"]))
         out += (f'<div class="grey" style="font-size:{0.38*fs}px;margin-top:{0.12*fs}px">{esc(p["etichetta_rif"])}: '
-                f'{rif} <b class="promo">{esc(p["sconto_sito"])}</b></div>')
+                f'{rif} <b class="promo">{risp}</b></div>')
     return out
 
 
-def righe_info(p, fs, quantita=True):
+def righe_info(p, fs, quantita=True, compatto=False):
+    """Sconto quantità e consegna. compatto=True (A4, colonna accanto al QR): consegna e spedizione su due righe."""
     righe = []
     v = p.get("sconto_quantita")
     if quantita and v:
-        righe.append(f'{ICONA_QTA} Da {v["da"]} pz: <b>{euro(v["prezzo"])}</b> cad. <b class="promo">({esc(v["risparmio"])})</b>')
-    righe.append(f'{ICONA_NEGOZIO} Venduto da: <b>{esc(p.get("venditore") or "—")}</b>')
+        cad = "" if compatto else " cad."
+        righe.append(f'{ICONA_QTA} Da {v["da"]} pz: <b>{euro(v["prezzo"])}</b>{cad} <b class="promo">({esc(v["risparmio"])})</b>')
     c = p.get("consegna") or {}
     costo = "spedizione gratuita" if c.get("costo") == "gratuita" else (f'spedizione {c["costo"]}' if c.get("costo") else "")
     gg = f'consegna in {c["giorni"]} gg lav.' if c.get("giorni") else ""
-    testo = " · ".join(x for x in (gg, costo) if x)
-    if testo:
-        righe.append(f'{ICONA_CAMION} {testo[0].upper() + testo[1:]}')
+    if compatto:
+        if gg:
+            righe.append(f'{ICONA_CAMION} {gg[0].upper() + gg[1:]}')
+        if costo:
+            icona = '<span style="display:inline-block;width:1.15em"></span>' if gg else ICONA_CAMION
+            righe.append(f'{icona} {costo[0].upper() + costo[1:]}')
+    else:
+        testo = " · ".join(x for x in (gg, costo) if x)
+        if testo:
+            righe.append(f'{ICONA_CAMION} {testo[0].upper() + testo[1:]}')
     return "".join(f'<div style="font-size:{fs}px;line-height:1.45;white-space:nowrap">{r}</div>' for r in righe)
+
+
+def riga_marca(p):
+    """Marca (a sinistra) e codice articolo METRO (a destra, "Ref" come sulla pagina prodotto)."""
+    ref = f'<span class="ref">Ref {esc(p["ref"])}</span>' if p.get("ref") else ""
+    return f'<span>{esc(p.get("marca", "")) or "&nbsp;"}</span>{ref}'
+
+
+# colore e icona per categoria (striscia sotto la testata, chip della versione WhatsApp)
+_SVG = ('<svg viewBox="0 0 24 24" width="{w}" height="{w}" fill="none" stroke="{c}" stroke-width="2" '
+        'stroke-linecap="round" stroke-linejoin="round" style="display:block">{p}</svg>')
+STILE_CATEGORIA = {
+    "Bar e Caffetteria": ("#8A5A35", '<path d="M4 9h12v4a6 6 0 0 1-6 6 6 6 0 0 1-6-6z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/>'
+                                      '<path d="M8 3v3M12 3v3"/>'),
+    "Cottura": ("#E8740C", '<path d="M12 3c.8 3.2 5 5.4 5 10a5 5 0 0 1-10 0c0-2.4 1.3-4 2.4-5 .3 1.5 1 2.5 2 2.9-.2-2.8-.4-5.3.6-7.9z"/>'),
+    "Lavaggio": ("#00968F", '<path d="M12 3s6 6.4 6 11a6 6 0 0 1-12 0c0-4.6 6-11 6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/>'),
+    "Preparazione": ("#3C9A48", '<path d="M4 20 14.5 9.5"/><path d="M14.5 9.5 20 4c1 3.2-.2 6.4-3.2 8.8z"/><path d="M6.5 15.5l2 2"/>'),
+    "Refrigerazione": ("#2B8FD6", '<path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="M9 4l3 2 3-2M9 20l3-2 3 2"/>'),
+}
+
+
+def stile_categoria(titolo):
+    return STILE_CATEGORIA.get(titolo, (NAVY, '<circle cx="12" cy="12" r="6"/>'))
+
+
+def icona_categoria(titolo, w, colore="#fff"):
+    return _SVG.format(w=w, c=colore, p=stile_categoria(titolo)[1])
 
 
 def badge_foto(p, fs):
     out = ""
     if p.get("prezzo_rif") is not None:
-        out += (f'<div class="disc" style="position:absolute;top:0;left:0;font-size:{fs}px;'
-                f'padding:.15em .45em">{esc(p["sconto_sito"])}</div>')
+        if sconto(p) >= 10:
+            out += (f'<div class="disc" style="position:absolute;top:0;left:0;font-size:{1.45*fs}px;line-height:1;'
+                    f'padding:.18em .4em">{esc(p["sconto_sito"])}</div>')
+        else:
+            out += (f'<div style="position:absolute;top:0;left:0;font-size:{fs}px;font-weight:900;color:{RED};border:1.5px solid {RED};'
+                    f'border-radius:4px;padding:.1em .4em;background:#fff">{esc(p["sconto_sito"])}</div>')
     if p.get("classe_energetica"):
         k = p["classe_energetica"]
         col = EEC_COLORI.get(k[0], "#999")
@@ -253,13 +318,24 @@ def badge_foto(p, fs):
 
 def lista_punti(p, fs, n=3):
     li = "".join(f"<li>{esc_nb(x)}</li>" for x in p.get("punti", [])[:n])
+    if p.get("dimensioni"):
+        li += f'<li>Misure L×P×A: <b>{esc(p["dimensioni"]).replace(" ", "&nbsp;")}</b></li>'
     return f'<ul class="punti" style="font-size:{fs}px">{li}</ul>'
+
+
+def edizione(data):
+    import datetime as dt
+    try:
+        d = dt.datetime.strptime(data, "%d/%m/%Y")
+    except ValueError:
+        return data
+    return f"{d:%d/%m} – {(d + dt.timedelta(days=6)):%d/%m/%Y}"
 
 
 # ---------------------------------------------------------------- A4 (794 x 1123 px)
 def html_a4(cat, cfg, data):
     cards = ""
-    prodotti = cat["prodotti"][:MAX_REFERENZE]
+    prodotti = ordina(cat["prodotti"][:MAX_REFERENZE])
     righe_con_stelle = {i // 3 for i, p in enumerate(prodotti) if mostra_valutazione(p)}
     for i, p in enumerate(prodotti):
         stelle_a4 = blocco_valutazione(p, 10.5) or (
@@ -267,48 +343,55 @@ def html_a4(cat, cfg, data):
         url = con_utm(p["url"], cfg, cat["titolo"], "volantino-pdf")
         url_qr = con_utm(p["url"], cfg, cat["titolo"], "a4-qr", contenuto=False)
         cards += f"""
-<div class="card">
+<div class="card{' best' if i == 0 and sconto(p) >= 15 else ''}">{'<div class="rib">OFFERTA TOP</div>' if i == 0 and sconto(p) >= 15 else ''}
   <div class="foto"><img src="{foto(p)}" alt="{esc(p["nome"])}">{badge_foto(p, 12)}</div>
-  <div class="brand">{esc(p.get("marca", ""))}</div>
+  <div class="brand">{riga_marca(p)}</div>
   <div class="nome">{esc_nb(p["nome"])}</div>
   {stelle_a4}
   <div style="margin-top:7px" class="punti-a4">{lista_punti(p, 10.8)}</div>
   <div class="sep"></div>
   {blocco_prezzo(p, 25)}
-  <div style="margin-top:5px">{righe_info(p, 10.2)}</div>
-  <div style="flex:1"></div>
   <div class="cta">
-    <a class="btn" href="{esc(url)}">Acquista online ›</a>
-    <a href="{esc(url)}" class="qr"><img src="{qr_uri(url_qr)}" alt="QR code"><span>Inquadra</span></a>
+    <div class="cta-sx"><div>{righe_info(p, 9.8, compatto=True)}</div><a class="btn" href="{esc(url)}">Acquista online ›</a></div>
+    <a href="{esc(url)}" class="qr"><img src="{qr_uri(url_qr)}" alt="QR code"><span>Inquadra e acquista</span></a>
   </div>
 </div>"""
     nota = esc(cfg["note_legali"].format(data=data))
     return f"""<!doctype html><html lang="it"><head><meta charset="utf-8">
-<title>Volantino METRO {esc(cat["titolo"])} – Mercato Online</title><style>{css_base()}
+<title>Volantino METRO {esc(cat["titolo"])} – MarketPlace</title><style>{css_base()}
 @page {{ size: A4; margin: 0; }}
 body {{ width: 794px; height: 1123px; overflow: hidden; background: {BG}; display: flex; flex-direction: column; }}
 .top {{ background: {NAVY}; height: 50px; padding: 0 26px; display: flex; align-items: center; justify-content: space-between; flex: none; }}
 .top .mo {{ color: #fff; font-weight: 700; font-size: 14px; border-left: 1px solid rgba(255,255,255,.35); padding-left: 12px; margin-left: 12px; }}
 .top .url {{ color: #fff; opacity: .85; font-size: 12px; }}
-.hero {{ background: #fff; padding: 12px 26px; border-bottom: 1px solid #DCE3EC; display: flex; justify-content: space-between; align-items: flex-end; flex: none; }}
+.hero {{ background: #fff; padding: 12px 26px; border-bottom: 4px solid {stile_categoria(cat["titolo"])[0]}; display: flex; justify-content: space-between; align-items: flex-end; flex: none; }}
 .bc {{ color: {BLUE}; font-size: 11px; }}
-h1 {{ font-size: 34px; font-weight: 900; line-height: 1.1; margin-top: 2px; }}
-.sub {{ font-size: 13px; color: #33578E; margin-top: 2px; max-width: 470px; }}
+h1 {{ font-size: 34px; font-weight: 900; line-height: 1.1; margin-top: 4px; display: flex; align-items: center; gap: 10px; }}
+h1 .ico {{ width: 36px; height: 36px; border-radius: 50%; background: {stile_categoria(cat["titolo"])[0]}; display: flex; align-items: center; justify-content: center; flex: none; }}
+.sub {{ font-size: 13px; color: #33578E; margin-top: 2px; max-width: 470px; text-wrap: balance; }}
+.ed {{ display: inline-block; background: {YELLOW}; color: {NAVY}; font-size: 11px; font-weight: 900; padding: 2px 8px; border-radius: 3px; letter-spacing: .3px; }}
 .chip {{ background: #E6F0FF; border-radius: 20px; padding: 6px 13px; font-size: 12px; font-weight: 700; white-space: nowrap; text-align: center; }}
 .agg {{ font-size: 10.5px; color: {GREY}; margin-top: 6px; text-align: right; }}
 .grid {{ flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr);
          gap: 9px; padding: 8px 18px 4px; min-height: 0; }}
+.card.best {{ border: 2px solid {RED}; position: relative; }}
+.card.best .foto {{ margin-top: 16px; }}
+.rib {{ position: absolute; top: 0; right: 0; background: {RED}; color: #fff; font-size: 9px; font-weight: 900;
+        letter-spacing: .5px; padding: 3px 9px; border-radius: 0 0 0 7px; z-index: 2; }}
 .card {{ background: #fff; border: 1px solid #DCE3EC; border-radius: 10px; padding: 9px 12px 6px;
          display: flex; flex-direction: column; min-height: 0; overflow: hidden; }}
-.foto {{ position: relative; height: 92px; flex: none; display: flex; align-items: center; justify-content: center; }}
-.foto img {{ max-height: 90px; max-width: 100%; object-fit: contain; }}
-.brand {{ font-size: 9.5px; letter-spacing: .5px; color: {GREY}; margin-top: 6px; text-transform: uppercase; }}
+.foto {{ position: relative; flex: 1 1 0; min-height: 72px; }}
+.foto img {{ position: absolute; inset: 0; margin: auto; max-height: 100%; max-width: 100%; object-fit: contain; }}
+.brand {{ font-size: 9.5px; letter-spacing: .5px; color: {GREY}; margin-top: 6px; text-transform: uppercase; display: flex;
+          justify-content: space-between; gap: 6px; white-space: nowrap; }}
+.brand .ref {{ text-transform: none; letter-spacing: 0; font-size: 8.5px; }}
 .nome {{ font-size: 13px; font-weight: 700; line-height: 1.25; margin-top: 2px; display: -webkit-box;
          -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 32px; }}
 .sep {{ border-top: 1px solid #E8EDF3; margin: 6px 0 7px; }}
-.punti-a4 {{ min-height: 52px; }}
-.cta {{ display: flex; align-items: center; gap: 10px; margin-top: 4px; }}
-.cta .btn {{ flex: 1; font-size: 13px; padding: 11px 4px; }}
+.punti-a4 {{ min-height: 52px; flex: none; }}
+.cta {{ display: flex; align-items: stretch; gap: 10px; margin-top: 6px; flex: none; }}
+.cta-sx {{ flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; }}
+.cta .btn {{ font-size: 13px; padding: 10px 4px; }}
 .qr {{ display: flex; flex-direction: column; align-items: center; }}
 .qr img {{ width: 76px; height: 76px; }}
 .qr span {{ font-size: 8px; line-height: 1; margin-top: 1px; color: {GREY}; }}
@@ -316,19 +399,20 @@ h1 {{ font-size: 34px; font-weight: 900; line-height: 1.1; margin-top: 2px; }}
 .bottom {{ background: {NAVY}; color: #fff; padding: 12px 26px; display: flex; align-items: center; justify-content: space-between; flex: none; }}
 .bottom .t1 {{ font-size: 12px; font-weight: 700; color: {YELLOW}; }}
 .bottom .t2 {{ font-size: 14px; font-weight: 700; margin-top: 1px; }}
-.bottom .out {{ font-size: 12.5px; font-weight: 700; }}
+.bottom .out {{ font-size: 12.5px; font-weight: 700; border: 1.5px solid #fff; border-radius: 6px; padding: 7px 12px; }}
 </style></head><body>
-<div class="top"><div style="display:flex;align-items:center">{logo_svg(22)}<span class="mo">Mercato Online</span></div>
+<div class="top"><div style="display:flex;align-items:center">{logo_svg(22)}<span class="mo">MarketPlace</span></div>
   <span class="url">metro.it/marketplace</span></div>
 <div class="hero">
-  <div><div class="bc">Mercato Online › {esc(cat["titolo"])}</div><h1>{esc(cat["titolo"])}</h1>
+  <div><div class="ed">SELEZIONE DELLA SETTIMANA · {edizione(data)}</div>
+       <h1><span class="ico">{icona_categoria(cat["titolo"], 22)}</span>{esc(cat["titolo"])}</h1>
        <div class="sub">{esc(cat.get("sottotitolo", ""))}</div></div>
   <div><div class="chip">★ Venduti direttamente da METRO</div><div class="agg">Prezzi IVA esclusa · verificati il {esc(data)}</div></div>
 </div>
 <div class="grid">{cards}</div>
 <div class="legal">{nota}</div>
 <div class="bottom"><div><div class="t1">{esc(cfg["footer_titolo"])}</div><div class="t2">{esc(cfg["footer_testo"])}</div></div>
-  <div class="out">Vedi tutta la categoria su metro.it</div></div>
+  <a class="out" href="{esc(con_utm(cat.get('url_categoria', 'https://www.metro.it/marketplace'), cfg, cat['titolo'], 'volantino-pdf'))}">Vedi tutta la categoria su metro.it ›</a></div>
 </body></html>"""
 
 
@@ -336,7 +420,7 @@ h1 {{ font-size: 34px; font-weight: 900; line-height: 1.1; margin-top: 2px; }}
 def html_wa_pdf(cat, cfg, data):
     """PDF da smartphone: una pagina per prodotto; gli unici link sono il pulsante "Acquista online"
     e il QR code."""
-    prodotti = cat["prodotti"][:MAX_REFERENZE]
+    prodotti = ordina(cat["prodotti"][:MAX_REFERENZE])
     tot = len(prodotti)
     nota = esc(cfg["note_legali"].format(data=data))
 
@@ -345,15 +429,14 @@ def html_wa_pdf(cat, cfg, data):
         url = con_utm(p["url"], cfg, cat["titolo"], "whatsapp-pdf")
         url_qr = con_utm(p["url"], cfg, cat["titolo"], "wa-qr", contenuto=False)
         schede += f"""<section class="pag" id="p{i}">
-<div class="top"><div class="riga">{logo_svg(42)}<span class="mo">Mercato Online</span></div>
-  <span class="cat">{esc(cat["titolo"])} · {i}/{tot}</span></div>
+<div class="top"><div class="riga">{logo_svg(42)}<span class="mo">MarketPlace</span></div>
+  <span class="cat">{icona_categoria(cat["titolo"], 30)}{esc(cat["titolo"])} · {i}/{tot}</span></div>
 <div class="foto"><img src="{foto(p)}" alt="{esc(p["nome"])}">{badge_foto(p, 36)}</div>
 <div class="corpo">
-  <div class="brand">{esc(p.get("marca", ""))}</div>
+  <div class="brand">{riga_marca(p)}</div>
   <div class="nome">{esc_nb(p["nome"])}</div>
   {blocco_valutazione(p, 32)}
   <div style="margin-top:22px">{lista_punti(p, 36)}</div>
-  <div style="flex:1"></div>
   <div style="margin-top:18px">{blocco_prezzo(p, 104)}</div>
   <div class="info">{righe_info(p, 31)}</div>
   <div class="cta"><a class="btn big" href="{esc(url)}">Acquista Online</a>
@@ -364,7 +447,7 @@ def html_wa_pdf(cat, cfg, data):
 </section>"""
 
     return f"""<!doctype html><html lang="it"><head><meta charset="utf-8">
-<title>Volantino METRO {esc(cat["titolo"])} – Mercato Online (smartphone)</title><style>{css_base()}
+<title>Volantino METRO {esc(cat["titolo"])} – MarketPlace (smartphone)</title><style>{css_base()}
 @page {{ size: 1080px 1920px; margin: 0; }}
 body {{ width: 1080px; }}
 .pag {{ width: 1080px; height: 1920px; overflow: hidden; display: flex; flex-direction: column; break-after: page; background: {BG}; }}
@@ -391,12 +474,13 @@ h1 {{ font-size: 100px; font-weight: 900; line-height: 1; margin-top: 34px; }}
 .out {{ display: block; margin-top: 22px; border: 2px solid #fff; border-radius: 12px; padding: 18px; text-align: center; font-size: 30px; font-weight: 700; }}
 /* scheda prodotto */
 .top {{ background: {NAVY}; height: 120px; padding: 0 50px; display: flex; align-items: center; justify-content: space-between; flex: none; }}
-.top .cat {{ color: {NAVY}; background: #fff; border-radius: 40px; padding: 10px 26px; font-size: 27px; font-weight: 700; }}
-.foto {{ position: relative; height: 580px; min-height: 440px; margin: 28px 50px 0; flex: 0 1 auto; display: flex; align-items: center; justify-content: center;
-         background: #fff; border-radius: 22px; padding: 24px; }}
-.foto img {{ max-height: 100%; max-width: 100%; object-fit: contain; }}
-.corpo {{ flex: 1 0 auto; padding: 24px 56px 0; display: flex; flex-direction: column; }}
-.brand {{ font-size: 26px; letter-spacing: 1px; color: {GREY}; text-transform: uppercase; }}
+.top .cat {{ color: #fff; background: {stile_categoria(cat["titolo"])[0]}; border-radius: 40px; padding: 10px 26px 10px 18px; font-size: 27px;
+            font-weight: 700; display: flex; align-items: center; gap: 10px; }}
+.foto {{ position: relative; min-height: 440px; margin: 28px 50px 0; flex: 1 1 0; background: #fff; border-radius: 22px; }}
+.foto img {{ position: absolute; inset: 24px; margin: auto; max-width: calc(100% - 48px); max-height: calc(100% - 48px); object-fit: contain; }}
+.corpo {{ flex: none; padding: 24px 56px 0; display: flex; flex-direction: column; }}
+.brand {{ font-size: 26px; letter-spacing: 1px; color: {GREY}; text-transform: uppercase; display: flex; justify-content: space-between; gap: 20px; }}
+.brand .ref {{ text-transform: none; letter-spacing: 0; font-size: 24px; }}
 .nome {{ font-size: 50px; font-weight: 900; line-height: 1.15; margin-top: 4px; display: -webkit-box; -webkit-line-clamp: 2;
          -webkit-box-orient: vertical; overflow: hidden; flex-shrink: 0; }}
 .info {{ background: #fff; border-radius: 16px; padding: 16px 24px; margin: 18px 0 22px; border: 2px solid #DCE3EC; }}
@@ -415,7 +499,7 @@ h1 {{ font-size: 100px; font-weight: 900; line-height: 1; margin-top: 34px; }}
 def messaggio(cat, cfg, data):
     """Testo d'accompagnamento facoltativo (formattazione WhatsApp), con i link cliccabili."""
     num = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣"]
-    righe = [f"*METRO Mercato Online · {cat['titolo']}*",
+    righe = [f"*METRO MarketPlace · {cat['titolo']}*",
              f"Ti invio una selezione di attrezzature professionali vendute direttamente da METRO (prezzi IVA esclusa verificati su metro.it il {data}).",
              "Nel PDF tocca *Acquista Online* per andare direttamente al prodotto.", ""]
     for i, p in enumerate(cat["prodotti"][:MAX_REFERENZE]):
@@ -473,7 +557,7 @@ def unisci_pdf(files, dest):
         w.append(f)
         w.add_outline_item(titolo, pagina)
     w.add_metadata({"/Title": os.path.splitext(os.path.basename(dest))[0].replace("_", " "),
-                    "/Author": "METRO Mercato Online"})
+                    "/Author": "METRO MarketPlace"})
     with open(dest, "wb") as fh:
         w.write(fh)
 

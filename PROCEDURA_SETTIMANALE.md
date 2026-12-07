@@ -70,7 +70,9 @@ python src/rotazione.py aggiorna /tmp/pagine/*.json
 ```
 che legge ogni pagina con `estrai_pagina.py` e aggiorna l'articolo nel catalogo (`prezzo`,
 `prezzo_rif`/`etichetta_rif`/`sconto_sito` solo se il prezzo è rosso, `venditore`, `consegna`,
-`sconto_quantita` (fascia minima), `valutazione`, `classe_energetica`, `disponibilita_limitata`, `immagine`)
+`sconto_quantita` (fascia minima), `valutazione`, `classe_energetica`, `disponibilita_limitata`, `immagine`,
+`ref` = codice articolo "Ref AAA…" e `dimensioni` = misure L × P × A, scritte solo se confermate dal titolo della
+pagina perché i dati tecnici del sito a volte hanno la virgola spostata)
 e lo marca `ok` oppure `escluso` con il motivo: pagina non trovata o non acquistabile, consegna oltre 4 settimane,
 prezzo sotto 290 € IVA esclusa, **venditore diverso da METRO** ("Venduto da" ≠ METRO, sempre letto dalla
 pagina prodotto, mai dalla ricerca). Un articolo escluso resta nel catalogo e viene ricontrollato più avanti.

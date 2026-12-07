@@ -32,7 +32,8 @@
         "verificato": "2026-12-07",
         "promo": true,
         "nome_sito": "CookRite By Atosa, cuocipasta monovasca da terra, acciaio inox, 400x900x1140, vasca stampata in AISI 316, cestelli in AISI 304 inclusi, grigio",
-        "ex_fisso": "2026-11-23"
+        "ex_fisso": "2026-11-23",
+        "ref": "AAA0046141065"
       },
       {
         "id": "0757ed03-b760-4e7b-bfb8-bd0485444e7c",
@@ -98,7 +99,9 @@
         "verificato": "2026-12-07",
         "promo": true,
         "nome_sito": "METRO PROFESSIONAL Piastra grill GEG2112, acciaio inox, 72x49.8x24 cm, raccogligrasso rimovibile, superficie liscia/scanalata e cromata, argento",
-        "ex_fisso": "2026-11-23"
+        "ex_fisso": "2026-11-23",
+        "ref": "AAA0000704482",
+        "dimensioni": "72 × 49,8 × 24 cm"
       },
       {
         "id": "b6cfdbc2-03c6-45b4-a0f7-e0914103bd98",
@@ -122,7 +125,9 @@
         "stato": "ok",
         "promo": false,
         "nome_sito": "METRO PROFESSIONAL forno a vapore combinato GCS1007M, manuale",
-        "verificato": "2026-12-07"
+        "verificato": "2026-12-07",
+        "ref": "AAA0046369163",
+        "dimensioni": "73 × 85,5 × 85 cm"
       },
       {
         "id": "3bf9844d-062d-41c9-96f8-73f4152836f6",
@@ -155,7 +160,9 @@
           "Convezione, grill e scongelamento",
           "250 °C in meno di 15 minuti",
           "2 teglie e 2 griglie incluse"
-        ]
+        ],
+        "ref": "AAA0000061972",
+        "dimensioni": "59 × 70,5 × 59 cm"
       },
       {
         "id": "87be9511-30ec-4da0-b8ce-02b369297684",
@@ -686,7 +693,9 @@
         "disponibilita_limitata": true,
         "immagine": "https://images.metro-marketplace.eu/item_image/aa0bf1a1-f733-4e9d-aff6-0058e0933b86?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "Atosa, vetrina calda showcase da banco classic WHY125L,ante in vetro temperato scorrevoli (lato operatore), acciao inox,700 x 580 x 678 mm",
-        "verificato": "2026-12-07"
+        "verificato": "2026-12-07",
+        "ref": "AAA0046119384",
+        "dimensioni": "58 × 70 × 67,8 cm"
       },
       {
         "id": "29ccb00b-d7c4-492c-b432-47aa4aebade1",
@@ -769,7 +778,9 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/3757cdd1-a722-4bba-85bd-3ca1ad575777?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "Fry Top Premium liscio extra large CPASXLLP Casselin",
-        "verificato": "2026-12-07"
+        "verificato": "2026-12-07",
+        "ref": "AAA0045576813",
+        "dimensioni": "90 × 58,8 × 22,7 cm"
       }
     ],
     "Refrigerazione": [
@@ -835,7 +846,9 @@
         "prezzo_rif": 899.0,
         "etichetta_rif": "Prezzo più basso 30 gg",
         "sconto_sito": "-2%",
-        "ex_fisso": "2026-11-23"
+        "ex_fisso": "2026-11-23",
+        "ref": "AAA0000704369",
+        "dimensioni": "120 × 72,5 × 206,6 cm"
       },
       {
         "id": "4b039b5d-88c4-45ad-8af3-2f350dade9fb",
@@ -868,7 +881,9 @@
         "verificato": "2026-12-07",
         "promo": true,
         "nome_sito": "METRO Professional Frigorifero per bevande GSC2360C, 62 x 64.6 x 193.5 cm, 347 L, bianco",
-        "ex_fisso": "2026-11-23"
+        "ex_fisso": "2026-11-23",
+        "ref": "AAA0000913673",
+        "dimensioni": "62 × 64,6 × 193,5 cm"
       },
       {
         "id": "cbd24e26-1c42-4e27-95ac-0f2eef5a3b01",
@@ -1196,7 +1211,9 @@
           "Da -22 a -15 °C",
           "7 ripiani da 55 kg ciascuno",
           "Serratura e pannello digitale"
-        ]
+        ],
+        "ref": "AAA0000255170",
+        "dimensioni": "78 × 74 × 192,5 cm"
       },
       {
         "id": "e41998a8-fc80-4e1c-b138-d3bd96a98625",
@@ -1352,7 +1369,9 @@
           "Da 0 a 8 °C per ingredienti freschi",
           "Per contenitori da GN 1/1 a GN 1/6",
           "Compatta: 90 x 70 x 88,8 cm"
-        ]
+        ],
+        "ref": "AAA0000022825",
+        "dimensioni": "90 × 70 × 88,8 cm"
       },
       {
         "id": "b487b915-07ce-44ff-9efc-f96180708184",
@@ -1646,7 +1665,9 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/70525e15-9d80-431f-b0ff-f87386b27827?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO PROFESSIONAL Frigorifero con porta in vetro GRE1400G, acciaio inox, 131.4 x 80.5 x 209 cm, 1260 L, argento",
-        "verificato": "2026-12-07"
+        "verificato": "2026-12-07",
+        "ref": "AAA0046577042",
+        "dimensioni": "131,4 × 80,5 × 209 cm"
       },
       {
         "id": "59f6e4af-f4dc-4f3b-a5c7-4a54a656b600",
@@ -1675,7 +1696,9 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/12c55651-5ee4-4c9e-b2df-639cbf8b17f8?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO PROFESSIONAL Congelatore GFR2700G, 73 x 80.5 x 209 cm, 645 L, argento",
-        "verificato": "2026-12-07"
+        "verificato": "2026-12-07",
+        "ref": "AAA0046587581",
+        "dimensioni": "73 × 80,5 × 209 cm"
       }
     ],
     "Preparazione": [
@@ -1774,7 +1797,9 @@
         "verificato": "2026-12-07",
         "promo": false,
         "nome_sito": "METRO Professional Tagliaverdure GVC1002, alluminio/acciaio inox, 25.76 x 64.26 x 55.34 cm, 550 W, 230 V, 290 giri/min, incluse 5 lame, argento",
-        "ex_fisso": "2026-11-23"
+        "ex_fisso": "2026-11-23",
+        "ref": "AAA0000022979",
+        "dimensioni": "25,8 × 64,3 × 55,3 cm"
       },
       {
         "id": "c6159039-c6d4-4374-b9cc-7b69ce216f18",
@@ -1802,7 +1827,9 @@
           "Spessore di taglio da 0 a 15 mm",
           "Affilatore integrato",
           "Corpo in lega alluminio-magnesio"
-        ]
+        ],
+        "ref": "AAA0047009774",
+        "dimensioni": "47,5 × 57,8 × 42,5 cm"
       },
       {
         "id": "9da0f559-ac64-4a0f-8e9c-980922ef5ac8",
@@ -1933,7 +1960,9 @@
         "stato": "ok",
         "promo": false,
         "nome_sito": "H.Koenig Affettatrice elettrica MSX250, professionale, spessore di taglio 0-12 mm, lama made in Italy da 25 cm, affilatoio integrato, 282 giri/min.",
-        "verificato": "2026-12-07"
+        "verificato": "2026-12-07",
+        "ref": "AAA0000768465",
+        "dimensioni": "42 × 51 × 39 cm"
       },
       {
         "id": "6a2495a8-e539-47be-9333-ec8a1093cb4e",
@@ -1984,7 +2013,9 @@
           "4 velocità in base all'impasto",
           "Vasca estraibile a sgancio rapido",
           "Uncino, spatola e frusta in inox"
-        ]
+        ],
+        "ref": "AAA0046701962",
+        "dimensioni": "47 × 54 × 81 cm"
       },
       {
         "id": "54d510a6-86fa-480c-84af-8b6309feda25",
@@ -2098,7 +2129,9 @@
           "risparmio": "-3%"
         },
         "nome_sito": "METRO Professional Macchina sottovuoto per alimenti GVS1200, acciaio inox / vetro, 37.2 x 44.3 x 24.9 cm, 7 L, pompa 70L/min, 5 funzioni, argento",
-        "verificato": "2026-12-07"
+        "verificato": "2026-12-07",
+        "ref": "AAA0045966489",
+        "dimensioni": "37,2 × 44,3 × 24,9 cm"
       },
       {
         "id": "0ee0501e-74b9-4829-9c99-7e443a146544",
@@ -2365,7 +2398,9 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/032c65bc-4baf-4916-a55d-2362f9f99780?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO Professional Tagliaverdure GVC2000, alluminio / acciaio inox, 24 x 58 x 53,5 cm, 750W, 230V, 350 kg/h, incl. 4 lame in acciaio inox, argento",
-        "verificato": "2026-12-07"
+        "verificato": "2026-12-07",
+        "ref": "AAA0045953491",
+        "dimensioni": "24 × 58 × 53,5 cm"
       }
     ],
     "Bar e Caffetteria": [
@@ -2400,7 +2435,9 @@
         "verificato": "2026-12-07",
         "promo": true,
         "nome_sito": "METRO Professional Frigorifero per bevande GSC4280, 59.5 x 54.5 x 159 cm, 280 L, bianco",
-        "ex_fisso": "2026-11-23"
+        "ex_fisso": "2026-11-23",
+        "ref": "AAA0046110891",
+        "dimensioni": "59,5 × 54,5 × 159 cm"
       },
       {
         "id": "3fbfea48-7a70-44d6-b26e-26e836b463cc",
@@ -2437,7 +2474,9 @@
         "verificato": "2026-12-07",
         "promo": true,
         "nome_sito": "METRO PROFESSIONAL Lavabicchieri GGW1040E, 46.5 x 51.0 x 69.5 cm, 230 V, 30 cicli di lavaggio/h, cesto 40 x 40 cm, senza pompa di scarico",
-        "ex_fisso": "2026-11-23"
+        "ex_fisso": "2026-11-23",
+        "ref": "AAA0045485273",
+        "dimensioni": "46,5 × 51 × 69,5 cm"
       },
       {
         "id": "d93f31fb-5142-4afd-a360-eb22599463e5",
@@ -2493,7 +2532,9 @@
         "stato": "ok",
         "promo": true,
         "nome_sito": "METRO PROFESSIONAL Macchina per cubetti di ghiaccio GIM1026B, 42 x 51.4 x 65.5 cm, 26 kg/24 h, forma conica cava",
-        "verificato": "2026-12-07"
+        "verificato": "2026-12-07",
+        "ref": "AAA0000969856",
+        "dimensioni": "42 × 51,4 × 65,5 cm"
       },
       {
         "id": "02babca3-9ff8-4c11-ba59-8b99d9f02920",
@@ -2831,7 +2872,9 @@
           "Da +2 a +8 °C, per torte e pasticcini",
           "2 ripiani regolabili da 20 kg",
           "Display temperatura, luce LED"
-        ]
+        ],
+        "ref": "AAA0001117103",
+        "dimensioni": "81 × 59,5 × 68,5 cm"
       },
       {
         "id": "ab3e9772-765c-4f18-a37d-016dcee21228",
@@ -3138,7 +3181,9 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/fee3f749-685c-43ae-acf4-90611bf9c743?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO Professional Frigorifero per bevande GSC4280B, metallo/vetro, 59.5 x 54.5 x 159 cm, 280 L, raffreddamento ventilato, 210 W, con serratura, nero",
-        "verificato": "2026-12-07"
+        "verificato": "2026-12-07",
+        "ref": "AAA0046109842",
+        "dimensioni": "59,5 × 54,5 × 159 cm"
       },
       {
         "id": "a5180394-06b0-4877-b02a-1f53f827dfb3",
@@ -3171,7 +3216,9 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/c570769b-4620-4eab-b21a-bc7f9d57f865?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "METRO Professional Frigo vetrina per bevande GBC3102, alluminio/vetro, 90 x 52 x 86.5cm, 198 L, ventilata, 2 porte, nero",
-        "verificato": "2026-12-07"
+        "verificato": "2026-12-07",
+        "ref": "AAA0000695762",
+        "dimensioni": "90 × 52 × 86,5 cm"
       }
     ],
     "Lavaggio": [
@@ -3234,7 +3281,9 @@
         "verificato": "2026-12-07",
         "promo": true,
         "nome_sito": "METRO PROFESSIONAL Lavastoviglie GDW1050E, 56.5 x 61 x 82.5 cm, 230 V, 2.6 L/ciclo, senza pompa di scarico",
-        "ex_fisso": "2026-11-23"
+        "ex_fisso": "2026-11-23",
+        "ref": "AAA0045441655",
+        "dimensioni": "56,5 × 61 × 82,5 cm"
       },
       {
         "id": "40f1f937-9ce4-4b53-93b8-34cab52fe4cd",
@@ -3271,7 +3320,9 @@
         "verificato": "2026-12-07",
         "promo": true,
         "nome_sito": "METRO PROFESSIONAL Lavastoviglie a capotta GHW1000E, 75.5 x 74.5 x 148 cm, 400 V, 2.6 L/ciclo, senza pompa di scarico",
-        "ex_fisso": "2026-11-23"
+        "ex_fisso": "2026-11-23",
+        "ref": "AAA0045594409",
+        "dimensioni": "75,5 × 74,5 × 148 cm"
       },
       {
         "id": "ef6c0fb5-3155-4a11-b186-ea1d6a327c56",
@@ -3501,7 +3552,9 @@
           "Dosatori brillantante e detersivo",
           "Addolcitore incluso, 1,3 L/ciclo",
           "30 lavaggi/ora"
-        ]
+        ],
+        "ref": "AAA0045544991",
+        "dimensioni": "58,2 × 61 × 82,2 cm"
       },
       {
         "id": "fd7b93fb-8a4f-4e23-a0c9-5e3057ecd4de",
@@ -3528,7 +3581,8 @@
           "Fino a 48 cesti/ora",
           "Dosatori brillantante e detersivo",
           "Vasca e capotta in inox AISI 304"
-        ]
+        ],
+        "ref": "AAA0045544983"
       },
       {
         "id": "46717224-3c60-4bf5-bd24-f65822c47acc",
@@ -3715,7 +3769,9 @@
         "verificato": "2026-12-07",
         "prezzo_rif": 1841.74,
         "etichetta_rif": "Prezzo abituale",
-        "sconto_sito": "-3%"
+        "sconto_sito": "-3%",
+        "ref": "AAA0047450429",
+        "dimensioni": "46,8 × 51 × 71,4 cm"
       },
       {
         "id": "fb1666fa-f0c8-40e5-8c92-19a85233e422",
@@ -3829,7 +3885,9 @@
         "disponibilita_limitata": false,
         "immagine": "https://images.metro-marketplace.eu/item_image/6183aada-3e6f-4170-b505-d5a4dc3bc07e?impolicy=pdp_mobile_main_preview&imwidth=768",
         "nome_sito": "Lavabicchieri 350U con pompa di scarico CLV35UPV Casselin",
-        "verificato": "2026-12-07"
+        "verificato": "2026-12-07",
+        "ref": "AAA0045576561",
+        "dimensioni": "48,5 × 42 × 66 cm"
       },
       {
         "id": "ef7859cf-ae61-44fe-b490-3283fde3b3a0",

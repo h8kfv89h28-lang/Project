@@ -12,8 +12,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 class TestUtilita(unittest.TestCase):
     def test_euro(self):
-        self.assertEqual(g.euro(1499), "1.499,00 €")
-        self.assertEqual(g.euro(299.5), "299,50 €")
+        self.assertEqual(g.euro(1499), "1.499,00\u00a0€")
+        self.assertEqual(g.euro(299.5), "299,50\u00a0€")
 
     def test_nbsp(self):
         self.assertEqual(g.nbsp("Vetrina GHV1130, 130 L"), "Vetrina GHV1130, 130 L")
