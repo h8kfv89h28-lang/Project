@@ -405,6 +405,51 @@
           "e2afdc06-252f-4fa4-be61-ab1b6ce77a76"
         ]
       }
+    },
+    {
+      "data": "2026-12-14",
+      "categorie": {
+        "Cottura": [
+          "a3bf8dc7-5e1e-4ba6-94ca-3ee0675d3399",
+          "706efa43-26b2-453a-81ef-78c35e595971",
+          "bd7df5af-b63f-49f8-8173-b370bdee4b99",
+          "87911642-87e8-4b2d-b9b4-250bc1b75a6b",
+          "a43dc664-d49a-4bf3-a71f-fa967937081f",
+          "9251b4dc-c8d1-40ea-9a6c-36637607619f"
+        ],
+        "Refrigerazione": [
+          "92717672-e57e-4560-80eb-105dac929398",
+          "876d5afb-9a5b-4c0b-8b38-5f1ae466c341",
+          "559f17d0-9d0a-4e24-806e-bd0929c88d22",
+          "b487b915-07ce-44ff-9efc-f96180708184",
+          "5fc867c2-0a00-47e0-a3cd-65ae7e632de4",
+          "68df8a73-892f-4aa8-9aaf-b379f061f0ef"
+        ],
+        "Preparazione": [
+          "d4506de3-b26d-41bd-ab6b-34a8dd63b82b",
+          "e2c87f89-200a-4135-9ca9-4e683120e253",
+          "eb43ea43-dbb7-4c30-9498-8a366e7a7b56",
+          "9da0f559-ac64-4a0f-8e9c-980922ef5ac8",
+          "54d510a6-86fa-480c-84af-8b6309feda25",
+          "037d8701-126f-4ff1-b65e-98155aa9c94b"
+        ],
+        "Bar e Caffetteria": [
+          "0558b8d6-b00f-42ad-8477-bc5cadcfd3c3",
+          "e9ab1f96-350d-498c-9136-c5bef4f067b0",
+          "b2be4b4e-8093-4b26-b06d-3eb661087933",
+          "4893fa53-5f6a-47a2-9427-54625b209ca0",
+          "8a6d11d8-a669-42a8-9ed1-d992bc5a37d0",
+          "28cc9533-ea5f-4c75-a830-8ceb71e37a83"
+        ],
+        "Lavaggio": [
+          "33975196-e682-4fb3-b13d-8369a05c89da",
+          "f1cbdf15-7bfd-4eaf-9409-f56a8f58ac9e",
+          "96b8375b-45ed-483c-8ce6-6be35de15b4f",
+          "80e75737-6438-4e88-943c-14338aee3719",
+          "ef6c0fb5-3155-4a11-b186-ea1d6a327c56",
+          "ff4589e1-a624-4c82-9d01-f72872e4799c"
+        ]
+      }
     }
   ]
 }
